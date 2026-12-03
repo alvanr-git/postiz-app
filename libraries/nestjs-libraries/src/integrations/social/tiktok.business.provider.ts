@@ -215,8 +215,7 @@ export class TiktokBusinessProvider
     if (body.indexOf('reached_active_user_cap') > -1) {
       return {
         type: 'bad-body' as const,
-        value:
-          'TikTok daily user limit reached, please try again tomorrow',
+        value: 'TikTok daily user limit reached, please try again tomorrow',
       };
     }
 
@@ -460,7 +459,9 @@ export class TiktokBusinessProvider
     try {
       body = await (
         await this.fetch(
-          `${this.baseUrl}/business/publish/status/?business_id=${encodeURIComponent(
+          `${
+            this.baseUrl
+          }/business/publish/status/?business_id=${encodeURIComponent(
             integration.internalId
           )}&publish_id=${encodeURIComponent(pendingData.publishId)}`,
           {
@@ -493,10 +494,20 @@ export class TiktokBusinessProvider
       const asString = JSON.stringify(post);
       const handleError = this.handleErrors(asString);
       if (handleError?.type === 'refresh-token') {
-        throw new RefreshToken('tiktok-business', asString, '{}', handleError.value);
+        throw new RefreshToken(
+          'tiktok-business',
+          asString,
+          '{}',
+          handleError.value
+        );
       }
       if (handleError?.type === 'disconnect') {
-        throw new Disconnect('tiktok-business', asString, '{}', handleError.value);
+        throw new Disconnect(
+          'tiktok-business',
+          asString,
+          '{}',
+          handleError.value
+        );
       }
       return { status: 'pending', pendingData };
     }
@@ -557,7 +568,10 @@ export class TiktokBusinessProvider
 
   // The Business API is PULL_FROM_URL only: TikTok downloads the media from its
   // URL, there is no FILE_UPLOAD / chunked upload variant of these endpoints.
-  private buildVideoBody(businessId: string, firstPost: PostDetails<TikTokDto>) {
+  private buildVideoBody(
+    businessId: string,
+    firstPost: PostDetails<TikTokDto>
+  ) {
     const isDraft = this.contentPostingMethod(firstPost) === 'UPLOAD';
 
     return {
@@ -835,16 +849,14 @@ export class TiktokBusinessProvider
       },
     ],
   })
-  async musicSearch(
-    accessToken: string,
-    data: { genre?: string },
-    id: string
-  ) {
+  async musicSearch(accessToken: string, data: { genre?: string }, id: string) {
     const music = await (
       await this.fetch(
-        `${this.baseUrl}/discovery/cml/trending_list/?business_id=${encodeURIComponent(
-          id
-        )}${data?.genre ? `&genre=${encodeURIComponent(data.genre)}` : ''}`,
+        `${
+          this.baseUrl
+        }/discovery/cml/trending_list/?business_id=${encodeURIComponent(id)}${
+          data?.genre ? `&genre=${encodeURIComponent(data.genre)}` : ''
+        }`,
         {
           method: 'GET',
           headers: {
@@ -861,7 +873,12 @@ export class TiktokBusinessProvider
       const asString = JSON.stringify(music);
       const handleError = this.handleErrors(asString);
       if (handleError?.type === 'refresh-token') {
-        throw new RefreshToken('tiktok-business', asString, '{}', handleError.value);
+        throw new RefreshToken(
+          'tiktok-business',
+          asString,
+          '{}',
+          handleError.value
+        );
       }
       return [];
     }
@@ -905,7 +922,9 @@ export class TiktokBusinessProvider
 
     const locations = await (
       await this.fetch(
-        `${this.baseUrl}/business/publish/location/?business_id=${encodeURIComponent(
+        `${
+          this.baseUrl
+        }/business/publish/location/?business_id=${encodeURIComponent(
           id
         )}&search_query=${encodeURIComponent(data.q.slice(0, 100))}`,
         {
@@ -922,7 +941,12 @@ export class TiktokBusinessProvider
       const asString = JSON.stringify(locations);
       const handleError = this.handleErrors(asString);
       if (handleError?.type === 'refresh-token') {
-        throw new RefreshToken('tiktok-business', asString, '{}', handleError.value);
+        throw new RefreshToken(
+          'tiktok-business',
+          asString,
+          '{}',
+          handleError.value
+        );
       }
       return [];
     }
@@ -943,9 +967,7 @@ export class TiktokBusinessProvider
       await this.fetch(
         `${this.baseUrl}/business/video/list/?business_id=${encodeURIComponent(
           businessId
-        )}&fields=${encodeURIComponent(
-          JSON.stringify(fields)
-        )}&max_count=20`,
+        )}&fields=${encodeURIComponent(JSON.stringify(fields))}&max_count=20`,
         {
           method: 'GET',
           headers: {
@@ -984,11 +1006,25 @@ export class TiktokBusinessProvider
     const asString = JSON.stringify(body);
     const handleError = this.handleErrors(asString);
     if (handleError?.type === 'refresh-token') {
-      throw new RefreshToken('tiktok-business', asString, '{}', handleError.value);
+      throw new RefreshToken(
+        'tiktok-business',
+        asString,
+        '{}',
+        handleError.value
+      );
     }
     if (handleError?.type === 'disconnect') {
-      throw new Disconnect('tiktok-business', asString, '{}', handleError.value);
+      throw new Disconnect(
+        'tiktok-business',
+        asString,
+        '{}',
+        handleError.value
+      );
     }
+  }
+
+  analyticsDays() {
+    return [7, 30];
   }
 
   async analytics(
@@ -1025,6 +1061,10 @@ export class TiktokBusinessProvider
 
       const userStats = userStatsData?.data;
 
+      // Every value is a snapshot taken now (lifetime account counts and the
+      // lifetime counts of the latest videos), hence 'latest'. The daily
+      // business/get metrics that could load a previous period need the
+      // user.insights scope, which this provider does not request.
       const result: AnalyticsData[] = [];
 
       if (userStats) {
@@ -1032,6 +1072,7 @@ export class TiktokBusinessProvider
           result.push({
             label: 'Followers',
             percentageChange: 0,
+            aggregation: 'latest',
             data: [{ total: String(userStats.followers_count), date: today }],
           });
         }
@@ -1040,6 +1081,7 @@ export class TiktokBusinessProvider
           result.push({
             label: 'Following',
             percentageChange: 0,
+            aggregation: 'latest',
             data: [{ total: String(userStats.following_count), date: today }],
           });
         }
@@ -1048,6 +1090,7 @@ export class TiktokBusinessProvider
           result.push({
             label: 'Total Likes',
             percentageChange: 0,
+            aggregation: 'latest',
             data: [{ total: String(userStats.total_likes), date: today }],
           });
         }
@@ -1056,6 +1099,7 @@ export class TiktokBusinessProvider
           result.push({
             label: 'Videos',
             percentageChange: 0,
+            aggregation: 'latest',
             data: [{ total: String(userStats.videos_count), date: today }],
           });
         }
@@ -1086,24 +1130,28 @@ export class TiktokBusinessProvider
         result.push({
           label: 'Views',
           percentageChange: 0,
+          aggregation: 'latest',
           data: [{ total: String(totalViews), date: today }],
         });
 
         result.push({
           label: 'Recent Likes',
           percentageChange: 0,
+          aggregation: 'latest',
           data: [{ total: String(totalLikes), date: today }],
         });
 
         result.push({
           label: 'Recent Comments',
           percentageChange: 0,
+          aggregation: 'latest',
           data: [{ total: String(totalComments), date: today }],
         });
 
         result.push({
           label: 'Recent Shares',
           percentageChange: 0,
+          aggregation: 'latest',
           data: [{ total: String(totalShares), date: today }],
         });
       }
@@ -1180,7 +1228,9 @@ export class TiktokBusinessProvider
 
     const body = await (
       await this.fetch(
-        `${this.baseUrl}/business/publish/status/?business_id=${encodeURIComponent(
+        `${
+          this.baseUrl
+        }/business/publish/status/?business_id=${encodeURIComponent(
           integration.internalId
         )}&publish_id=${encodeURIComponent(publishId)}`,
         {
@@ -1234,10 +1284,18 @@ export class TiktokBusinessProvider
     try {
       const videoQueryData = await (
         await this.fetch(
-          `${this.baseUrl}/business/video/list/?business_id=${encodeURIComponent(
+          `${
+            this.baseUrl
+          }/business/video/list/?business_id=${encodeURIComponent(
             integrationId
           )}&fields=${encodeURIComponent(
-            JSON.stringify(['item_id', 'likes', 'comments', 'shares', 'video_views'])
+            JSON.stringify([
+              'item_id',
+              'likes',
+              'comments',
+              'shares',
+              'video_views',
+            ])
           )}&filters=${encodeURIComponent(
             JSON.stringify({ video_ids: [postId] })
           )}`,
