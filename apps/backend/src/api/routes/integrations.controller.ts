@@ -302,6 +302,12 @@ export class IntegrationsController {
       await ioRedis.set(`organization:${state}`, org.id, 'EX', 3600);
       await ioRedis.set(`login:${state}`, codeVerifier, 'EX', 3600);
       await ioRedis.set(
+        `provider:${state}`,
+        integrationProvider.identifier,
+        'EX',
+        3600
+      );
+      await ioRedis.set(
         `external:${state}`,
         JSON.stringify(getExternalUrl),
         'EX',
@@ -548,6 +554,11 @@ export class IntegrationsController {
     @Body('status') status: boolean
   ) {
     return this._integrationService.changePlugActivation(org.id, id, status);
+  }
+
+  @Get('/telegram/links')
+  async getTelegramLinks() {
+    return new TelegramProvider().getBotLinks();
   }
 
   @Get('/telegram/updates')
