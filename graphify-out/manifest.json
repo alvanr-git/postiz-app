@@ -3820,9 +3820,9 @@
     "semantic_hash": "afade50b1b49514fb70e8e7bf8e5f5b7"
   },
   ".agents/skills.json": {
-    "mtime": 1794831350.0168934,
-    "ast_hash": "f7e487ac3abd9b193acd8c9903101ce4",
-    "semantic_hash": "f7e487ac3abd9b193acd8c9903101ce4"
+    "mtime": 1797246430.4713008,
+    "ast_hash": "e983e511d6a3b96ccd3da6c23caf2fb0",
+    "semantic_hash": "e983e511d6a3b96ccd3da6c23caf2fb0"
   },
   "apps/backend/src/api/routes/clipping.controller.ts": {
     "mtime": 1795023820.2632933,
