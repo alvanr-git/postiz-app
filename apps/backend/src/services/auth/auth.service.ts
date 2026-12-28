@@ -17,6 +17,7 @@ import { TrackService } from '@gitroom/nestjs-libraries/track/track.service';
 import { TrackEnum } from '@gitroom/nestjs-libraries/user/track.enum';
 import { isDisposableEmailDomain } from 'disposable-email-domains-js';
 import { isFakeDomain } from 'fakefilter';
+import { MediaService } from '@gitroom/nestjs-libraries/database/prisma/media/media.service';
 import { PaymentService } from '@gitroom/nestjs-libraries/services/payment/payment.service';
 
 @Injectable()
@@ -28,7 +29,8 @@ export class AuthService {
     private _providerManager: AuthProviderManager,
     private _attributionService: AttributionService,
     private _trackService: TrackService,
-    private _paymentService: PaymentService
+    private _paymentService: PaymentService,
+    private _mediaService: MediaService
   ) {}
   // both packages ship their list and match subdomains of a listed domain
   private isDisposableEmail(email: string) {
@@ -211,7 +213,7 @@ export class AuthService {
     );
     const providerUser = await providerInstance.getUser(providerToken);
 
-    if (!providerUser) {
+    if (!providerUser || !providerUser.id) {
       throw new Error('Invalid provider token');
     }
 
@@ -359,14 +361,14 @@ export class AuthService {
   }
 
   async sendDeletionLink(user: User) {
-    const expires = dayjs().add(30, 'minutes');
+    const expires = dayjs().add(24, 'hours');
     const token = AuthChecker.signJWT(
       {
         id: user.id,
         type: 'delete-account',
         expires: expires.toISOString(),
       },
-      { expiresIn: '30m' }
+      { expiresIn: '24h' }
     );
 
     const format = (timeZone: string) =>
@@ -464,7 +466,11 @@ export class AuthService {
       }
     }
 
-    await this._userService.deleteAccount(userId);
+    const { deletedOrgs } = await this._userService.deleteAccount(userId);
+    for (const org of deletedOrgs) {
+      // not awaited and never throws: the account is deleted either way
+      this._mediaService.startDeleteOrganizationMedia(org.id);
+    }
   }
 
   async forgotReturn(body: ForgotReturnPasswordDto) {
@@ -570,14 +576,15 @@ export class AuthService {
       !redirectUri?.endsWith('/auth/oauth-mobile-callback') &&
       (!state || state !== stateCookie)
     ) {
-      throw new Error('Invalid state');
+      // the callback opened in another browser, or too late
+      throw new HttpException('Sign-in expired, please sign in again', 400);
     }
 
     const providerInstance = this._providerManager.getProvider(provider);
     const token = await providerInstance.getToken(code, redirectUri);
-    const user = await providerInstance.getUser(token);
-    if (!user) {
-      throw new Error('Invalid user');
+    const user = !!token && (await providerInstance.getUser(token));
+    if (!user || !user.id) {
+      throw new HttpException('Sign-in expired, please sign in again', 400);
     }
     const checkExists = await this._userService.getUserByProvider(
       user.id,
