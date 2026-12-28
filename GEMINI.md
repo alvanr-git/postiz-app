@@ -22,6 +22,7 @@ gcloud compute ssh chatbotx-server --project=chatbotx-503911 --zone=us-central1-
 - **Fork Remote (`origin`):** `https://github.com/alvanr-git/postiz-app.git` (`main`)
 - **Upstream Remote (`upstream`):** `https://github.com/gitroomhq/postiz-app.git`
 - **Automated CI/CD:** Pushing to `origin/main` triggers `.github/workflows/deploy.yml`, which builds `ghcr.io/alvanr-git/postiz-app:latest` and runs `sudo /opt/deploy/zero_downtime_deploy.sh postiz` on `chatbotx-server`.
+- **Stagger Deploys with ChatbotX:** Never push `postiz-app` and `ChatbotX` simultaneously. Both share `chatbotx-server` (48 GB disk); push one, wait for its GitHub Actions deploy to finish and prune old images, then push the other so both do not pull multi-GB Docker images at the same time.
 - **Always pull first** (`git pull origin main`) before editing and **push immediately** when ready to deploy. Never commit `.env` or secrets.
 
 ## 3. Codebase Conventions
