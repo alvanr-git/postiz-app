@@ -1,286 +1,310 @@
-# Graph Report - .  (2026-12-15)
+# Graph Report - .  (2026-12-30)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
 
 ## Summary
-- 7313 nodes · 14533 edges · 601 communities (313 shown, 288 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 104 edges (avg confidence: 0.64)
+- 7309 nodes · 14892 edges · 459 communities (337 shown, 122 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 112 edges (avg confidence: 0.64)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4793df81`
+- Built from commit: `a5fe14dc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- use.values.ts
-- useModals
-- SocialProvider
-- PostDetails
-- PostsService
-- useFetch
-- tool.list.ts
-- tools
-- IntegrationService
-- FacebookProvider
-- set.timezone.tsx
-- calendar.tsx
-- SubscriptionService
-- index.tsx
-- StripeService
-- MediaService
-- AuthService
-- IUploadProvider
-- PublicIntegrationsController
-- OAuthService
-- useLaunchStore
-- api.module.ts
-- posts.service.ts
-- manifest.json
-- organization.service.ts
-- IntegrationsController
-- AgentGraphService
-- OrganizationService
-- clipping.service.ts
-- PostsController
-- IntegrationRepository
-- getSsrfSafeDispatcher
-- postWorkflowV105
-- GetOrgFromRequest
-- UsersService
-- automations.tsx
-- useVariables
-- BillingController
-- comments.components.tsx
-- PostResponse
-- MediaController
-- PaymentService
-- is.general.server.side.ts
-- devDependencies
 - dependencies
-- OrganizationRepository
-- AutomationRepository
-- XProvider
-- UsersController
-- main.billing.component.tsx
-- mcp.relay.service.ts
-- GetUserFromRequest
-- AuthController
-- SetsDto
-- SignatureDto
-- stripHtmlValidation
-- tags.component.tsx
-- CreateAgencyDto
-- agent.tsx
-- onboarding.modal.tsx
-- linkedin.page.provider.ts
-- OpenaiService
-- PaymentProviderAbstract
-- AutomationService
-- VideoManager
-- LinkedinProvider
-- ShortLinking
-- AnnouncementDto
-- list.tsx
-- compilerOptions
-- PrismaRepository
-- OAuthController
-- compilerOptions
-- InstagramProvider
-- AdminStatsRepository
-- ThirdPartyManager
 - useT
-- ClippingActivity
-- PostActivity
+- PostResponse
+- useFetch
+- .fetch
+- index.tsx
+- useModals
+- PostsService
+- tools
+- PostDetails
+- AgentToolInterface
+- set.timezone.tsx
+- AutomationService
+- calendar.tsx
+- FacebookProvider
+- OrganizationService
+- app.module.ts
+- StripeService
+- PublicIntegrationsController
+- MediaService
+- useLaunchStore
+- UsersService
+- OAuthService
+- PostsController
+- manifest.json
+- SubscriptionService
+- images.slides.ts
+- AutopostService
+- automation.service.ts
+- .sendWebhooks
+- internal.channels.tsx
+- IntegrationsController
+- ThirdPartyManager
+- IntegrationRepository
+- XProvider
+- BillingController
+- LinkedinProvider
+- devDependencies
+- EmailActivity
+- IntegrationService
+- GetOrgFromRequest
+- PaymentService
+- UsersController
+- WebhooksService
+- AuthController
+- OrganizationRepository
+- SetsDto
+- onboarding.modal.tsx
+- CreateAgencyDto
+- linkedin.page.provider.ts
+- GetUserFromRequest
+- YoutubeProvider
+- ShortLinking
+- useVariables
+- list.tsx
+- AnnouncementDto
+- MediaController
+- compilerOptions
+- bluesky.provider.ts
+- SettingsController
+- compilerOptions
+- MastodonProvider
+- TiktokBusinessProvider
+- AdminStatsRepository
+- PublicController
+- render.analytics.tsx
 - targets
 - EncryptionService
-- TiktokBusinessProvider
 - TumblrProvider
-- SettingsController
-- PublicController
 - impersonate.tsx
-- EmailActivity
+- TiktokProvider
+- .getIntegrationById
+- .connectSocialInternal
+- AuthService
+- ClippingService
 - EmailInterface
-- attribution.provider.interface.ts
+- PendingCheckResponse
 - PixelProviderAbstract
 - scripts
+- OAuthController
+- start.mcp.ts
 - compilerOptions
 - compilerOptions
-- launches.component.tsx
-- internal.channels.tsx
-- editor.tsx
+- register.tsx
 - compilerOptions
-- oauth.service.ts
-- IsSafeWebhookUrl
 - ThreadsProvider
+- attribution.provider.interface.ts
+- PaymentProviderAbstract
+- AgentGraphService
+- ClippingActivity
+- MediaRepository
+- Post
+- IUploadProvider
+- NoAuthIntegrationsController
+- oauth.controller.ts
+- KickProvider
 - layout.component.tsx
-- ClippingService
-- YoutubeProvider
+- show.all.providers.tsx
+- GetPostsDto
 - compilerOptions
-- AgentGraphInsertService
-- webhook.url.validator.ts
-- LinkedinPageProvider
-- AutomationActivity
-- public.api.module.ts
+- is.general.server.side.ts
+- PrismaRepository
+- main.billing.component.tsx
+- link.preview.card.tsx
+- stripHtmlValidation
+- .getSocialIntegration
+- OpenaiService
+- r2.uploader.ts
 - page.tsx
 - variable.context.tsx
-- overrides
+- mcp.relay.service.ts
+- AutopostDto
+- TumblrDto
+- TwitchProvider
+- MediaActivity
 - initialize.sentry.ts
-- Post
 - YoutubeSettingsDto
 - AutomationsController
-- automationsEnabled
 - package.json
+- AgentGraphInsertService
 - oauth-middleware.ts
 - GmbProvider
-- RedditProvider
-- app.module.ts
+- NotificationService
+- .authorize
 - ConfigurationChecker
 - scripts
-- preview.provider.component.tsx
+- continue.integration.tsx
+- launches.component.tsx
+- reddit.provider.tsx
+- post.content.client.tsx
+- IsSafeWebhookUrl
+- ssrf.safe.dispatcher.ts
 - NewsletterInterface
+- package.json
 - nest-cli.json
 - AutomationDto
-- WebhookController
-- nest-cli.json
-- login.tsx
-- all.providers.settings.ts
-- nest-cli.json
-- RedditSettingsDtoInner
-- TikTokDto
-- paths
 - CopilotController
-- AuthProviderAbstract
+- nest-cli.json
+- automationsEnabled
+- nest-cli.json
+- IntegrationsActivity
+- TikTokDto
+- CloudflareStorage
+- overrides
+- paths
 - messages.ts
 - admin-stats.component.tsx
-- facebook.background.ts
-- IntegrationManager
-- ThirdPartyRepository
-- InstagramDto
-- video.module.ts
-- package.json
-- .allowsEmailClaims
-- IntegrationsActivity
+- automation.modal.tsx
+- automations.tsx
+- VideoManager
+- DevToSettingsDto
+- UploadFactory
+- delete-account.component.tsx
+- automation.select.component.tsx
 - compilerOptions
 - AdminApplyCouponDto
 - posts.list.minify.ts
-- ClippingRepository
+- LoadToolsService
+- ThirdPartyRepository
 - DiscordProvider
-- TelegramProvider
-- r2.uploader.ts
+- WordpressProvider
+- revenuecat.provider.ts
 - ClippingController
 - EnterpriseController
-- deleteDialog
-- Postiz
+- agent.chat.tsx
+- new.uploader.tsx
+- postWorkflowV106
 - deny
-- start.mcp.ts
 - FarcasterProvider
+- LemmyProvider
+- IAuthenticator
 - compilerOptions
 - tsconfig.lib.json
 - .status
+- OAuthAppController
 - AppleProvider
+- linkedin.pixel.component.tsx
 - testimonial.component.tsx
-- postWorkflowV106
+- strip.links.ts
+- facebook.background.ts
+- postWorkflowV111
+- oauth.service.ts
+- ClippingRepository
+- HashnodeSettingsDto
 - LemmySettingsDtoInner
 - MediumSettingsDto
 - HashnodeProvider
-- SkoolProvider
-- IAuthenticator
+- ListmonkProvider
 - runpod.media.processor.ts
 - compilerOptions
 - tsconfig.lib.json
 - package.json
-- ClippingDto
 - .upload
-- ai.video.tsx
+- command.module.ts
 - package.json
-- video.activity.ts
-- MediaRepository
+- clipping.processor.interface.ts
 - CreateGeneratedPostsDto
-- HashnodeSettingsDto
-- WordpressDto
-- XDto
-- AnalyticsController
+- MediaDto
+- all.providers.settings.ts
 - compilerOptions
 - package.json
 - compilerOptions
 - background.ts
-- send.email.workflow.ts
-- AutopostDto
-- CreatePublicCommentDto
-- AuthorizeSelfHostedDto
-- GetPostsListDto
-- DevToSettingsDto
-- DribbbleProvider
-- OAuthAppController
-- billing.history.component.tsx
-- postWorkflowV109
+- comments.components.tsx
+- settings.component.tsx
 - postWorkflowV110
-- postWorkflowV108
-- postWorkflowV111
-- postWorkflowV107
 - postWorkflowV112
+- PublicAuthMiddleware
+- media.dto.ts
+- truncateForTemporal
+- CreatePublicCommentDto
+- GetPostsListDto
+- WordpressDto
+- XDto
+- DribbbleProvider
+- LocalStorage
+- posts.controller.ts
+- AuthProviderAbstract
+- billing.history.component.tsx
+- postWorkflowV108
+- postWorkflowV107
+- postWorkflowV109
+- postWorkflowV113
 - compilerOptions
-- ValidUrlExtension
-- hubspot.provider.ts
 - PinterestSettingsDto
 - SearchPostsDto
 - MoltbookProvider
-- TwitchProvider
-- NotificationsController
-- authorize.component.tsx
+- ApprovedAppsController
 - sentry.component.tsx
-- NotificationsRepository
-- MediaDto
-- infinite.workflow.register.ts
-- temporal.register.ts
+- instagram.collaborators.tsx
+- UpdatePostDateDto
+- ClippingDto
+- ShortLinkService
 - GoogleProvider
-- continue.integration.tsx
 - preview.wrapper.tsx
+- web3.list.tsx
+- clipping.workflow.ts
 - ReelFarmProvider
+- load.tools.service.ts
 - LoginUserDto
 - IntegrationTimeDto
-- mewe.provider.tsx
-- TumblrDto
+- FacebookDto
+- MeweDto
 - AddTeamMemberDto
-- MockRedis
-- RevenueCatProvider
-- ThrottlerBehindProxyGuard
 - MonitorController
 - posts.validation.exception.ts
 - removeAuth
 - FarcasterProvider
 - OauthProvider
+- WalletProvider
 - useFireEvents
+- threads.provider.tsx
 - plugs.context.ts
 - RegisterClientDto
+- media.list.tool.ts
+- ConnectLinkDto
 - GetMediaDto
+- CreateOAuthAppDto
 - PlugDto
 - farcaster.dto.ts
 - GmbSettingsDto
 - WhopDto
 - Dub
+- LinkedInPixelProvider
+- ExtractContentService
 - ClippingWidgetAuthMiddleware
 - GithubProvider
+- authorize.component.tsx
+- autopost.tsx
 - HealthController
 - .eslintrc.json
-- async.storage.ts
+- ClippingWidgetTicketTool
+- GroupListTool
+- IntegrationTriggerTool
 - StarsListDto
-- ForgotReturnPasswordDto
 - GeneratorDto
 - SaveMediaInformationDto
 - UploadDto
 - GetNotificationsDto
 - TokenExchangeDto
-- MeweProvider
+- UpdateOAuthAppDto
 - ListmonkDto
-- babel-jest
+- SkoolDto
+- integration.settings.transformer.ts
 - UpdatePostAttachmentsDto
 - AdminAddTeamMemberDto
 - NotEnoughScopes
 - .eslintrc.json
 - RootController
+- page.tsx
+- page.tsx
 - page.tsx
 - in-bridge.tsx
 - creation.method.badge.tsx
@@ -289,25 +313,29 @@
 - image-text-slides.provider.tsx
 - eslint.config.mjs
 - ValidContent
+- ClippingStatusTool
+- ClippingTool
+- UploadWidgetTool
 - ResendActivationDto
-- ConnectIntegrationDto
-- dev.to.settings.dto.ts
-- UserDetailDto
+- review-ask.dto.ts
 - FalService
+- temporal.heartbeat.ts
 - server.js
 - fetch-gtm.mjs
 - fetch-pixels.mjs
 - route.ts
 - return.url.component.tsx
+- page.tsx
 - use.move.to.integration.tsx
 - bold.text.tsx
 - u.text.tsx
 - email-notifications.component.tsx
 - register
 - UpdatePostSettingsDto
-- TimezoneDto
 - count.length.ts
 - hasExtension
+- MediaStatusTool
+- UploadFromUrlTool
 - GetOrgActivityDto
 - BillingCancelDto
 - BillingSyncDto
@@ -317,6 +345,9 @@
 - IntegrationFunctionDto
 - IntegrationNameDto
 - HubspotInstallQueryDto
+- TwitchDto
+- UpdateTeamMemberRoleDto
+- ISocialMediaIntegration
 - exclude
 - install.js
 - layout.tsx
@@ -326,77 +357,28 @@
 - agent.textarea.tsx
 - use.expend.tsx
 - use.hide.top.editor.tsx
+- html.component.tsx
 - mode.component.tsx
 - change.dir.client.tsx
+- self.hosted.component.tsx
 - render.preview.date.client.tsx
 - video.context.wrapper.tsx
 - video.wrapper.tsx
 - proxy.ts
 - send.email.signal.ts
 - autopost.workflow.ts
-- @copilotkit/react-ui
 - ShortlinkPreferenceDto
 - ChangePostStatusDto
 - CreateTagDto
+- EmailNotificationsDto
 - VideoFunctionDto
-- @nestjs/common
 - lib
 - tsconfig.json
-- accept-language
-- @ag-ui/mastra
 - eslint.config.mjs
 - next.config.js
+- next-env.d.ts
 - postcss.config.mjs
 - plus.jakarta.sans.font.ts
-- tailwind.config.cjs
-- @atproto/api
-- @aws-sdk/client-kms
-- @aws-sdk/client-s3
-- @aws-sdk/client-sesv2
-- @aws-sdk/lib-storage
-- @aws-sdk/s3-request-presigner
-- axios
-- bs58
-- bufferutil
-- canvas
-- @casl/ability
-- chart.js
-- class-transformer
-- class-validator
-- class-validator-jsonschema
-- clsx
-- compression
-- @copilotkit/react-textarea
-- @copilotkit/runtime
-- @copilotkit/runtime-client-gql
-- copy-to-clipboard
-- @crxjs/vite-plugin
-- dayjs
-- dotenv-cli
-- @dub/analytics
-- emoji-picker-react
-- eslint
-- eslint-config-next
-- evp_bytestokey
-- file-type
-- google-auth-library
-- @hookform/resolvers
-- hot-reload-extension-vite
-- i18next
-- i18next-browser-languagedetector
-- i18next-resources-to-backend
-- image-to-pdf
-- isomorphic-dompurify
-- jest
-- jest-environment-node
-- jsdom
-- json-to-graphql-query
-- jsonwebtoken
-- @langchain/community
-- @langchain/core
-- @langchain/langgraph
-- @langchain/openai
-- @langchain/tavily
 - all.two.level.subdomain.ts
 - agent.categories.ts
 - agent.topics.ts
@@ -407,167 +389,35 @@
 - oauth.user.id.from.request.ts
 - track.enum.ts
 - user.agent.ts
-- lodash
-- @mantine/core
-- @mantine/dates
-- @mantine/hooks
-- @mastra/client-js
-- @mastra/core
-- @mastra/mcp
-- @mastra/memory
-- @mastra/pg
-- @meronex/icons
-- mime
-- mime-types
-- multer
-- @nest-lab/throttler-storage-redis
-- @nestjs/cli
-- @nestjs/core
-- @nestjs/microservices
-- @nestjs/platform-express
-- @nestjs/swagger
-- nestjs-temporal-core
-- @nestjs/throttler
-- next
-- next-plausible
-- @neynar/nodejs-sdk
-- node-fetch
-- node-telegram-bot-api
-- nodemailer
-- nostr-tools
-- openai
-- p-limit
-- parse5
-- polotno
-- @postiz/wallets
-- @prisma/client
-- react-country-flag
-- react-dnd
-- react-dnd-html5-backend
-- react-dom
-- react-dropzone
-- react-hook-form
-- react-hotkeys-hook
-- react-i18next
-- react-sortablejs
-- react-tag-autocomplete
-- react-tooltip
-- react-use-cookie
-- react-use-keypress
-- reflect-metadata
-- remove-markdown
-- resend
-- rss-parser
-- rxjs
-- sass
-- @sentry/nestjs
-- @sentry/nextjs
-- @sentry/profiling-node
-- @sentry/react
-- sha256
-- sharp
-- slugify
-- @solana/wallet-adapter-react
-- @solana/wallet-adapter-react-ui
-- stripe
-- @stripe/react-stripe-js
-- @stripe/stripe-js
-- striptags
-- subtitle
-- @swc/helpers
-- swr
-- tailwind-scrollbar
-- tailwindcss
-- @temporalio/activity
-- @temporalio/client
-- @temporalio/worker
-- @temporalio/workflow
-- timezones-list
-- @tiptap/extension-document
-- @tiptap/extension-hard-break
-- @tiptap/extension-history
-- @tiptap/extension-paragraph
-- @tiptap/extension-underline
-- @tiptap/react
-- @tiptap/suggestion
-- tldts
-- tslib
-- tweetnacl
-- twitter-api-v2
-- twitter-text
-- @types/bcrypt
-- @types/jsonwebtoken
-- @types/lodash
-- @types/mime
-- @types/mime-types
-- @types/multer
-- @types/nodemailer
-- @types/parse5
-- @types/react-dropzone
-- @types/remove-markdown
-- @types/sha256
-- @types/striptags
-- @types/yup
-- @uidotdev/usehooks
-- @uppy/aws-s3
-- @uppy/compressor
-- @uppy/core
-- @uppy/dashboard
-- @uppy/drag-drop
-- @uppy/file-input
-- @uppy/progress-bar
-- @uppy/react
-- @uppy/status-bar
-- @uppy/xhr-upload
-- use-debounce
-- utf-8-validate
-- viem
-- ws
-- yargs
-- yup
-- zod
-- zustand
-- prettier
-- prisma
-- @swc/cli
-- @testing-library/react
-- @types/compression
-- @types/express
-- @types/jest
-- @types/qrcode
-- @types/react-dom
-- @types/uuid
-- @types/yargs
-- typescript
-- vite-tsconfig-paths
-- @vitest/ui
 - @gitroom/frontend/*
 - create-namespace-default.sh
 - docker-build.sh
 - docker-create.sh
 - pre-commit
 - UsePipes
-- UploadedFile
-- UseInterceptors
 - UsePipes
-- Catch
 - Activity
 - ActivityMethod
+- Catch
+- JSONSchema
 - Global
 - Module
 - Inject
 - IsEmail
 - MinLength
-- Transform
+- ArrayMaxSize
+- IsEmail
+- MaxLength
 - ArrayMinSize
 - Validate
-- JSONSchema
 - IsDefined
+- MinLength
+- ArrayMinSize
+- Matches
 - MinLength
 - ValidatorConstraint
 - Injectable
 - Injectable
-- JSONSchema
 - Video
 - ArrayMaxSize
 - IsArray
@@ -575,159 +425,160 @@
 - Type
 - ValidateNested
 - PostPlug
+- Transform
+- UploadedFile
+- UseInterceptors
+- PaymentController
 
 ## God Nodes (most connected - your core abstractions)
 1. `PostDetails` - 137 edges
-2. `PostResponse` - 128 edges
-3. `useT()` - 118 edges
-4. `IntegrationService` - 108 edges
-5. `PostsService` - 101 edges
-6. `useModals()` - 99 edges
-7. `SocialProvider` - 97 edges
-8. `useVariables()` - 97 edges
+2. `PostResponse` - 129 edges
+3. `IntegrationService` - 112 edges
+4. `PostsService` - 109 edges
+5. `useT()` - 108 edges
+6. `SocialProvider` - 97 edges
+7. `useModals()` - 92 edges
+8. `SocialAbstract` - 89 edges
 9. `AuthTokenDetails` - 87 edges
-10. `useSettings()` - 83 edges
+10. `useSettings()` - 81 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `AnalyticsComponent()` --calls--> `useFetch()`  [EXTRACTED]
   apps/frontend/src/components/analytics/analytics.component.tsx → libraries/helpers/src/utils/custom.fetch.tsx
+- `Activate()` --indirect_call--> `timer()`  [INFERRED]
+  apps/frontend/src/components/auth/activate.tsx → libraries/helpers/src/utils/timer.ts
 - `ForgotReturn()` --indirect_call--> `ForgotReturnPasswordDto`  [INFERRED]
   apps/frontend/src/components/auth/forgot-return.tsx → libraries/nestjs-libraries/src/dtos/auth/forgot-return.password.dto.ts
-- `ChatbaseComponentLoad()` --calls--> `useFetch()`  [EXTRACTED]
-  apps/frontend/src/components/layout/chatbase.component.tsx → libraries/helpers/src/utils/custom.fetch.tsx
 - `SaveSetModal()` --calls--> `useT()`  [EXTRACTED]
   apps/frontend/src/components/sets/sets.tsx → libraries/react-shared-libraries/src/translation/get.transation.service.client.ts
-- `CreateThumbnail()` --calls--> `useVariables()`  [EXTRACTED]
-  apps/frontend/src/components/launches/helpers/media.settings.component.tsx → libraries/react-shared-libraries/src/helpers/variable.context.tsx
+- `ThirdPartyMenuComponent()` --calls--> `deleteDialog()`  [EXTRACTED]
+  apps/frontend/src/components/third-parties/third-party.component.tsx → libraries/react-shared-libraries/src/helpers/delete.dialog.tsx
 
 ## Import Cycles
+- 3-file cycle: `libraries/nestjs-libraries/src/database/prisma/autopost/autopost.service.ts -> libraries/nestjs-libraries/src/database/prisma/posts/posts.service.ts -> libraries/nestjs-libraries/src/database/prisma/organizations/organization.service.ts -> libraries/nestjs-libraries/src/database/prisma/autopost/autopost.service.ts`
 - 4-file cycle: `apps/frontend/src/components/launches/ai.video.tsx -> apps/frontend/src/components/videos/video.render.component.tsx -> apps/frontend/src/components/videos/providers/seedance.provider.tsx -> apps/frontend/src/components/media/media.component.tsx -> apps/frontend/src/components/launches/ai.video.tsx`
 
-## Communities (601 total, 288 thin omitted)
+## Communities (459 total, 122 thin omitted)
 
-### Community 0 - "use.values.ts"
-Cohesion: 0.04
-Nodes (58): Empty, finalInformation, IsOptional, useValues(), MediaComponent(), DiscordComponent(), DribbbleSettings(), callToActionTypes (+50 more)
+### Community 0 - "dependencies"
+Cohesion: 0.01
+Nodes (190): dependencies, accept-language, @ag-ui/mastra, @ai-sdk/openai, @atproto/api, @aws-sdk/client-kms, @aws-sdk/client-s3, @aws-sdk/client-sesv2 (+182 more)
 
-### Community 1 - "useModals"
-Cohesion: 0.04
-Nodes (74): FarcasterApproval(), FarcasterProvider(), AddProviderButton(), AddProviderComponent(), ChromeExtensionWarning(), CustomVariables(), ExtensionNotFound(), resolver (+66 more)
-
-### Community 2 - "SocialProvider"
+### Community 1 - "useT"
 Cohesion: 0.06
-Nodes (46): getSsrfSafeAxios(), ssrfSafeAxios, ssrfSafeConnector, BadBody, Disconnect, PublishedWithError, rangeReadFailure(), RefreshToken (+38 more)
+Nodes (68): useCustomProviderFunction(), useIntegration(), Empty, finalInformation, getValues(), IsOptional, useSettings(), useValues() (+60 more)
 
-### Community 3 - "PostDetails"
-Cohesion: 0.03
-Nodes (15): DevToProvider, Tool, MediumProvider, Tool, PinterestProvider, Rules, Tool, SlackProvider (+7 more)
+### Community 2 - "PostResponse"
+Cohesion: 0.06
+Nodes (51): timer(), PostWithConditionals, IntegrationManager, Injectable, RefreshIntegrationService, Inject, Injectable, BadBody (+43 more)
 
-### Community 4 - "PostsService"
-Cohesion: 0.03
-Nodes (6): PostAnalyticsTool, Injectable, PostsRepository, Injectable, PostsService, Injectable
-
-### Community 5 - "useFetch"
+### Community 3 - "useFetch"
 Cohesion: 0.05
-Nodes (64): AdminErrorsComponent(), ErrorDetailsModal(), ErrorRow, ErrorsResponse, safeParse(), useErrorsList(), usePlatformsList(), AdminWhitelistComponent() (+56 more)
+Nodes (69): metadata, AdminErrorsComponent(), ErrorDetailsModal(), ErrorRow, ErrorsResponse, safeParse(), useErrorsList(), usePlatformsList() (+61 more)
 
-### Community 6 - "tool.list.ts"
-Cohesion: 0.04
-Nodes (52): AgentToolInterface, ToolReturn, getAuth(), checkAuth(), ClippingStatusTool, Injectable, ClippingTool, Injectable (+44 more)
-
-### Community 7 - "tools"
-Cohesion: 0.05
-Nodes (94): destructiveHint, openWorldHint, readOnlyHint, app_info, category, description, display_name, subtitle (+86 more)
-
-### Community 8 - "IntegrationService"
+### Community 4 - ".fetch"
 Cohesion: 0.03
-Nodes (22): NoAuthIntegrationsController, ApiTags, Body, CheckPolicies, Controller, Get, Param, Post (+14 more)
+Nodes (19): DevToProvider, Tool, LinkedinPageProvider, DashboardFunction, Plug, Rules, MediumProvider, Tool (+11 more)
 
-### Community 9 - "FacebookProvider"
+### Community 5 - "index.tsx"
+Cohesion: 0.03
+Nodes (68): getList(), RepeatComponent(), ReviewAsk, ReviewAskBanner(), useReviewAsk(), Check(), TagsComponentInner(), hours (+60 more)
+
+### Community 6 - "useModals"
 Cohesion: 0.04
-Nodes (18): FacebookDto, IsBoolean, IsIn, IsOptional, IsString, IsUrl, ValidateIf, FacebookProvider (+10 more)
+Nodes (56): FarcasterApproval(), FarcasterProvider(), AddProviderButton(), AddProviderComponent(), ChromeExtensionWarning(), CustomVariables(), ExtensionNotFound(), resolver (+48 more)
 
-### Community 10 - "set.timezone.tsx"
+### Community 7 - "PostsService"
+Cohesion: 0.03
+Nodes (4): PostsRepository, Injectable, PostsService, Injectable
+
+### Community 8 - "tools"
+Cohesion: 0.05
+Nodes (97): destructiveHint, openWorldHint, readOnlyHint, app_info, category, description, display_name, subtitle (+89 more)
+
+### Community 9 - "PostDetails"
+Cohesion: 0.06
+Nodes (20): Collaborators, InstagramAudio, InstagramDto, IsArray, IsBoolean, IsDefined, IsIn, IsNumber (+12 more)
+
+### Community 10 - "AgentToolInterface"
+Cohesion: 0.08
+Nodes (35): AgentToolInterface, ToolReturn, checkAuth(), onPlatform(), DeletePostTool, Injectable, IntegrationAnalyticsTool, Injectable (+27 more)
+
+### Community 11 - "set.timezone.tsx"
+Cohesion: 0.04
+Nodes (55): AnalyticsComponent(), Chart(), ForksList, Stars, StarsAndForksInterface, StarsList, TotalList, StarsAndForks() (+47 more)
+
+### Community 12 - "AutomationService"
+Cohesion: 0.05
+Nodes (8): AutomationRepository, storableText(), Injectable, AutomationService, clean(), escapeRegex(), plain(), Injectable
+
+### Community 13 - "calendar.tsx"
+Cohesion: 0.05
+Nodes (44): Calendar(), CalendarColumn, CalendarItem, CalendarContext, CalendarWeekProvider(), getDateRange(), ListStateFilter, useCalendar() (+36 more)
+
+### Community 14 - "FacebookProvider"
+Cohesion: 0.03
+Nodes (15): FacebookProvider, AutomationAction, DashboardFunction, Rules, InstagramProvider, AutomationAction, DashboardFunction, Rules (+7 more)
+
+### Community 15 - "OrganizationService"
+Cohesion: 0.06
+Nodes (25): authenticatedController, authenticatedController, AuthMiddleware, connectBrowser(), mainUrlPaths, Injectable, SuperAdminGuard, Injectable (+17 more)
+
+### Community 16 - "app.module.ts"
+Cohesion: 0.04
+Nodes (32): ApiModule, Module, AppModule, Global, Module, PoliciesGuard, Injectable, { sendEmail } (+24 more)
+
+### Community 17 - "StripeService"
 Cohesion: 0.07
-Nodes (37): AnalyticsComponent(), Chart(), ForksList, Stars, StarsAndForksInterface, StarsList, TotalList, StarsAndForks() (+29 more)
-
-### Community 11 - "calendar.tsx"
-Cohesion: 0.06
-Nodes (39): CalendarColumn, CalendarItem, convertTimeFormatBasedOnLocality(), DaySlotColumn, DayView(), hours, ListView(), slotDate() (+31 more)
-
-### Community 12 - "SubscriptionService"
-Cohesion: 0.06
-Nodes (4): SubscriptionRepository, Injectable, SubscriptionService, Injectable
-
-### Community 13 - "index.tsx"
-Cohesion: 0.05
-Nodes (39): DatePickerPanel(), getList(), RepeatComponent(), toPickerDate(), mediaLibrarySize(), MultiMediaComponent(), Pagination(), Polonto (+31 more)
-
-### Community 15 - "MediaService"
-Cohesion: 0.04
-Nodes (15): Injectable, UploadWidgetAuthMiddleware, MediaActivity, Activity, ActivityMethod, Injectable, { checkMediaProcessing, failMediaProcessing }, processMediaWorkflow() (+7 more)
-
-### Community 16 - "AuthService"
-Cohesion: 0.06
-Nodes (13): AuthService, Injectable, getSsrfSafeFetch(), BlueskyProvider, getVideoJobStatus(), startVideoUpload(), Plug, Rules (+5 more)
-
-### Community 17 - "IUploadProvider"
-Cohesion: 0.06
-Nodes (17): megabytes(), uploadWidgetHtml(), ALLOWED_MIME_TYPES, CloudflareStorage, { fileTypeFromBuffer }, { fileTypeStream }, getMaxSize(), maxSizeStream() (+9 more)
+Nodes (5): BillingSubscribeDto, IsIn, Transform, StripeService, PaymentProvider
 
 ### Community 18 - "PublicIntegrationsController"
 Cohesion: 0.11
 Nodes (17): PublicIntegrationsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+9 more)
 
-### Community 19 - "OAuthService"
-Cohesion: 0.07
-Nodes (5): Get, OAuthRepository, Injectable, OAuthService, Injectable
+### Community 19 - "MediaService"
+Cohesion: 0.06
+Nodes (15): Injectable, UploadWidgetAuthMiddleware, GenerateImageTool, Injectable, GenerateVideoTool, Injectable, Injectable, UploadWidgetStatusTool (+7 more)
 
 ### Community 20 - "useLaunchStore"
 Cohesion: 0.06
-Nodes (33): AiImage(), AiImageModal(), list, Integrations, LinkedinCompanyPop(), CreateThumbnail(), MediaComponentInner(), postUrlEmitter (+25 more)
+Nodes (33): AgentList(), PropertiesContext, AiImage(), AiImageModal(), list, AiVideo(), Modal(), Integrations (+25 more)
 
-### Community 21 - "api.module.ts"
-Cohesion: 0.08
-Nodes (26): authenticatedController, ChannelsContext, AuthorizationActions, Sections, SubscriptionException, AbilityPolicy, CheckPolicies(), AppAbility (+18 more)
-
-### Community 22 - "posts.service.ts"
+### Community 21 - "UsersService"
 Cohesion: 0.06
-Nodes (22): bareDomain, schemeUrl, stripLinks(), urlRegex(), dallePrompt, generateContent, model, WorkflowChannelsState (+14 more)
+Nodes (4): Injectable, UsersRepository, Injectable, UsersService
 
-### Community 23 - "manifest.json"
+### Community 22 - "OAuthService"
+Cohesion: 0.08
+Nodes (4): OAuthRepository, Injectable, OAuthService, Injectable
+
+### Community 23 - "PostsController"
+Cohesion: 0.11
+Nodes (17): PostsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+9 more)
+
+### Community 24 - "manifest.json"
 Cohesion: 0.05
 Nodes (38): crxI18n(), stripDevIcons(), background, service_worker, type, description, externally_connectable, matches (+30 more)
 
-### Community 24 - "organization.service.ts"
-Cohesion: 0.08
-Nodes (25): refuseStaleSelection(), IsEmail, AuthService, decrypt_legacy_using_IV(), deriveLegacyKeyIv(), encrypt_legacy_using_IV(), { keyLength, ivLength }, CreateOrgUserDto (+17 more)
-
-### Community 25 - "IntegrationsController"
-Cohesion: 0.14
-Nodes (13): IntegrationsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+5 more)
-
-### Community 26 - "AgentGraphService"
-Cohesion: 0.05
-Nodes (15): CommandModule, Module, bootstrap(), AgentRun, Command, Injectable, RefreshTokens, Command (+7 more)
-
-### Community 27 - "OrganizationService"
+### Community 25 - "SubscriptionService"
 Cohesion: 0.07
-Nodes (6): AuthMiddleware, Injectable, OrganizationService, Injectable, TrackService, Injectable
+Nodes (4): SubscriptionRepository, Injectable, SubscriptionService, Injectable
 
-### Community 28 - "clipping.service.ts"
-Cohesion: 0.18
-Nodes (10): ClippingStop, DeepgramService, Injectable, ClipJob, ClippingTranscript, ClippingWord, ClipResult, IngestJob (+2 more)
+### Community 26 - "images.slides.ts"
+Cohesion: 0.06
+Nodes (31): ExposeVideoFunction, IsIn, Validate, ValidatorConstraint, ValidIn, VideoDto, elevenLabsError(), getAudioDuration() (+23 more)
 
-### Community 29 - "PostsController"
-Cohesion: 0.12
-Nodes (14): PostsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+6 more)
-
-### Community 31 - "getSsrfSafeDispatcher"
+### Community 27 - "AutopostService"
 Cohesion: 0.07
-Nodes (11): getSsrfSafeDispatcher(), isReadTimeout(), stripQuery(), LemmyProvider, Tool, Rules, Tool, WordpressProvider (+3 more)
+Nodes (23): AutopostController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+15 more)
 
-### Community 32 - "postWorkflowV105"
+### Community 28 - "automation.service.ts"
 Cohesion: 0.10
-Nodes (29): {
+Nodes (23): ChannelsContext, AuthorizationActions, Sections, SubscriptionException, AbilityPolicy, CheckPolicies(), AppAbility, getErrorMessage() (+15 more)
+
+### Community 29 - ".sendWebhooks"
+Cohesion: 0.10
+Nodes (30): {
   getPostsList,
   inAppNotification,
   changeState,
@@ -741,527 +592,581 @@ Nodes (29): {
   updatePost,
   sendWebhooks,
   isCommentable,
-}, iterate, poke (+21 more)
+}, iterate, poke (+22 more)
 
-### Community 33 - "GetOrgFromRequest"
-Cohesion: 0.08
-Nodes (17): AutopostController, ApiTags, Body, Controller, Delete, Get, Param, Put (+9 more)
-
-### Community 34 - "UsersService"
-Cohesion: 0.08
-Nodes (4): Injectable, UsersRepository, Injectable, UsersService
-
-### Community 35 - "automations.tsx"
-Cohesion: 0.10
-Nodes (21): AutomationButton(), AutomationDraft, AutomationModal(), Match, AutomationNote(), AutomationPreview(), withLinks(), AutomationSummary() (+13 more)
-
-### Community 36 - "useVariables"
-Cohesion: 0.08
-Nodes (25): FAQComponent(), useFaqList(), TelegramLink, TelegramProvider(), useTelegramLinks(), ChatbaseComponent(), ChromeExtensionComponent(), DubAnalytics() (+17 more)
-
-### Community 37 - "BillingController"
-Cohesion: 0.17
-Nodes (11): BillingController, ApiTags, Body, CheckPolicies, Controller, Get, GetOrgFromRequest, GetUserFromRequest (+3 more)
-
-### Community 38 - "comments.components.tsx"
-Cohesion: 0.08
-Nodes (31): checkConfiguration(), start(), Auth(), metadata, RedditPreview(), RenderRedditComponent(), CommentBody(), CommentComposer() (+23 more)
-
-### Community 39 - "PostResponse"
-Cohesion: 0.09
-Nodes (5): KickProvider, MastodonCustomProvider, MastodonProvider, ClientInformation, PostResponse
-
-### Community 40 - "MediaController"
-Cohesion: 0.11
-Nodes (13): MediaController, ApiTags, Body, Controller, Delete, Get, GetOrgFromRequest, Param (+5 more)
-
-### Community 41 - "PaymentService"
-Cohesion: 0.09
-Nodes (14): PaymentController, ApiTags, Controller, Param, Req, StripeController, ApiTags, Controller (+6 more)
-
-### Community 42 - "is.general.server.side.ts"
+### Community 30 - "internal.channels.tsx"
 Cohesion: 0.07
-Nodes (15): metadata, metadata, metadata, metadata, metadata, metadata, metadata, metadata (+7 more)
+Nodes (23): delayOptions, SettingsModal(), useShowPostSelector(), aspectRatio, generateCaptions, HeygenProviderComponent(), useThirdPartyFunction(), useThirdPartyFunctionSWR() (+15 more)
 
-### Community 43 - "devDependencies"
-Cohesion: 0.05
-Nodes (39): cross-env, jest-environment-jsdom, jest-junit, jest-mock-extended, @nestjs/schematics, @nestjs/testing, devDependencies, cross-env (+31 more)
+### Community 31 - "IntegrationsController"
+Cohesion: 0.13
+Nodes (15): IntegrationsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+7 more)
 
-### Community 44 - "dependencies"
-Cohesion: 0.06
-Nodes (38): @ai-sdk/openai, cookie-parser, dotenv, googleapis, i18n-iso-countries, ioredis, @modelcontextprotocol/sdk, music-metadata (+30 more)
-
-### Community 45 - "OrganizationRepository"
-Cohesion: 0.08
-Nodes (5): Inject, NotificationService, Injectable, OrganizationRepository, Injectable
-
-### Community 46 - "AutomationRepository"
+### Community 32 - "ThirdPartyManager"
 Cohesion: 0.09
-Nodes (4): AutomationRepository, storableText(), Injectable, plain()
+Nodes (18): ThirdPartyController, ApiTags, Body, Controller, Delete, Get, GetOrgFromRequest, Param (+10 more)
 
-### Community 47 - "XProvider"
+### Community 34 - "XProvider"
 Cohesion: 0.10
 Nodes (4): Plug, PostPlug, Rules, XProvider
 
-### Community 48 - "UsersController"
+### Community 35 - "BillingController"
+Cohesion: 0.18
+Nodes (12): BillingController, ApiTags, Body, CheckPolicies, Controller, Get, GetOrgFromRequest, GetUserFromRequest (+4 more)
+
+### Community 36 - "LinkedinProvider"
+Cohesion: 0.08
+Nodes (12): LinkedinDto, IsBoolean, IsOptional, IsString, IsUrl, JSONSchema, ValidateIf, LinkedinProvider (+4 more)
+
+### Community 37 - "devDependencies"
+Cohesion: 0.05
+Nodes (41): devDependencies, babel-jest, cross-env, @crxjs/vite-plugin, eslint, eslint-config-next, jest, jest-environment-jsdom (+33 more)
+
+### Community 38 - "EmailActivity"
+Cohesion: 0.09
+Nodes (19): Activity, ActivityMethod, AutomationActivity, Injectable, EmailActivity, Injectable, Email, emailSignal (+11 more)
+
+### Community 39 - "IntegrationService"
+Cohesion: 0.06
+Nodes (4): Res, Inject, IntegrationService, Injectable
+
+### Community 40 - "GetOrgFromRequest"
+Cohesion: 0.09
+Nodes (17): SignatureController, ApiTags, Body, Controller, Delete, Get, Param, Put (+9 more)
+
+### Community 41 - "PaymentService"
+Cohesion: 0.12
+Nodes (9): StripeController, ApiTags, Controller, Req, PaymentPlatform, PaymentProviderManager, Injectable, PaymentService (+1 more)
+
+### Community 42 - "UsersController"
 Cohesion: 0.14
 Nodes (14): ApiTags, Body, CheckPolicies, Controller, Get, GetOrgFromRequest, GetUserFromRequest, Post (+6 more)
 
-### Community 49 - "main.billing.component.tsx"
-Cohesion: 0.10
-Nodes (27): Inputs, RegisterAfter(), WalletProvider, BillingFeatures(), EmbeddedBilling, FeatureItem, ModeComponent, useBillingFeatures() (+19 more)
+### Community 43 - "WebhooksService"
+Cohesion: 0.08
+Nodes (16): ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest, Param (+8 more)
 
-### Community 50 - "mcp.relay.service.ts"
-Cohesion: 0.09
-Nodes (17): getRelay(), ChatModule, Global, Module, AgentState, LoadToolsService, renderArray(), Injectable (+9 more)
-
-### Community 51 - "GetUserFromRequest"
-Cohesion: 0.09
-Nodes (17): AdminController, ApiTags, Body, Controller, Delete, Get, Param, Query (+9 more)
-
-### Community 52 - "AuthController"
-Cohesion: 0.12
+### Community 44 - "AuthController"
+Cohesion: 0.11
 Nodes (19): AuthController, ApiTags, Body, Controller, Get, Param, Post, Query (+11 more)
 
-### Community 53 - "SetsDto"
+### Community 45 - "OrganizationRepository"
+Cohesion: 0.06
+Nodes (4): crossSiteWrite(), refuseStaleSelection(), OrganizationRepository, Injectable
+
+### Community 46 - "SetsDto"
 Cohesion: 0.10
 Nodes (17): SetsController, ApiTags, Body, Controller, Delete, Get, Param, Put (+9 more)
 
-### Community 54 - "SignatureDto"
-Cohesion: 0.10
-Nodes (16): SignatureController, ApiTags, Body, Controller, Delete, Get, Param, Put (+8 more)
+### Community 47 - "onboarding.modal.tsx"
+Cohesion: 0.09
+Nodes (30): apiTab, cliCommands, OnboardingAgent, onboardingAgents, OnboardingModalProps, OnboardingStep1(), OnboardingStep2(), OnboardingTab (+22 more)
 
-### Community 55 - "stripHtmlValidation"
-Cohesion: 0.10
-Nodes (19): GeneralPreviewComponent(), FacebookPreview(), InstagramPreview(), LinkedinPreview(), PinterestPreview(), ShowAllProviders, TiktokPreview(), YoutubePreview() (+11 more)
-
-### Community 56 - "tags.component.tsx"
-Cohesion: 0.07
-Nodes (22): SelectChannels(), Check(), TagsComponentInner(), AudioResult, formatDuration(), InstagramAudioSelector(), SelectedAudio, graduationStrategies (+14 more)
-
-### Community 57 - "CreateAgencyDto"
+### Community 48 - "CreateAgencyDto"
 Cohesion: 0.08
 Nodes (16): AgenciesRepository, Injectable, AgenciesService, Injectable, CreateAgencyDto, CreateAgencyLogoDto, ArrayMaxSize, ArrayMinSize (+8 more)
 
-### Community 58 - "agent.tsx"
-Cohesion: 0.07
-Nodes (14): metadata, metadata, Agent(), AgentList(), AgentChat(), PropertiesContext, ConnectLink(), ConnectLinkDetails (+6 more)
-
-### Community 59 - "onboarding.modal.tsx"
-Cohesion: 0.09
-Nodes (29): apiTab, cliCommands, OnboardingAgent, onboardingAgents, OnboardingModalProps, OnboardingStep2(), OnboardingTab, otherAgents (+21 more)
-
-### Community 60 - "linkedin.page.provider.ts"
+### Community 49 - "linkedin.page.provider.ts"
 Cohesion: 0.06
 Nodes (34): AboutPageViews, AllDesktopPageViews, AllMobilePageViews, AllPageViews, CareersPageViews, Clicks, DesktopAboutPageViews, DesktopCareersPageViews (+26 more)
 
-### Community 61 - "OpenaiService"
-Cohesion: 0.05
-Nodes (30): ExposeVideoFunction, JSONSchema, HeygenProvider, DashboardFunction, ThirdParty, category, hook, model (+22 more)
+### Community 50 - "GetUserFromRequest"
+Cohesion: 0.10
+Nodes (14): AdminController, ApiTags, Body, Controller, Delete, Get, Param, Query (+6 more)
 
-### Community 62 - "PaymentProviderAbstract"
-Cohesion: 0.11
-Nodes (7): BillingSubscribeDto, IsIn, PaymentInvoice, PaymentProvider(), PaymentProviderAbstract, PaymentProviderParams, Transform
+### Community 51 - "YoutubeProvider"
+Cohesion: 0.10
+Nodes (7): isReadTimeout(), rangeReadFailure(), stripQuery(), clientAndYoutube(), DashboardFunction, Rules, YoutubeProvider
 
-### Community 63 - "AutomationService"
-Cohesion: 0.09
-Nodes (4): AutomationService, clean(), escapeRegex(), Injectable
-
-### Community 64 - "VideoManager"
-Cohesion: 0.08
-Nodes (16): GenerateVideoOptionsTool, Injectable, Injectable, VideoFunctionTool, getValidationSchemas(), IsIn, Validate, ValidatorConstraint (+8 more)
-
-### Community 65 - "LinkedinProvider"
-Cohesion: 0.09
-Nodes (5): LinkedinProvider, DashboardFunction, PostPlug, Rules, Tool
-
-### Community 66 - "ShortLinking"
+### Community 52 - "ShortLinking"
 Cohesion: 0.09
 Nodes (8): Empty, getOptions(), Kutt, getOptions(), LinkDrip, options, ShortIo, ShortLinking
 
-### Community 67 - "AnnouncementDto"
+### Community 53 - "useVariables"
+Cohesion: 0.10
+Nodes (21): FAQComponent(), useFaqList(), CreateThumbnail(), TelegramLink, TelegramProvider(), useTelegramLinks(), ChatbaseComponent(), ChromeExtensionComponent() (+13 more)
+
+### Community 54 - "list.tsx"
+Cohesion: 0.09
+Nodes (24): FacebookContinue, FacebookItem, GmbContinue, GmbItem, GmbSelection, InstagramContinue, InstagramItem, InstagramSelection (+16 more)
+
+### Community 55 - "AnnouncementDto"
 Cohesion: 0.10
 Nodes (16): AnnouncementsController, ApiTags, Body, Controller, Delete, Get, Param, AnnouncementsRepository (+8 more)
 
-### Community 68 - "list.tsx"
-Cohesion: 0.10
-Nodes (24): FacebookContinue, FacebookItem, GmbContinue, GmbItem, GmbSelection, InstagramContinue, InstagramItem, InstagramSelection (+16 more)
+### Community 56 - "MediaController"
+Cohesion: 0.14
+Nodes (14): MediaController, ApiTags, Body, Controller, Delete, Get, GetOrgFromRequest, Param (+6 more)
 
-### Community 69 - "compilerOptions"
+### Community 57 - "compilerOptions"
 Cohesion: 0.06
 Nodes (30): compilerOptions, allowJs, allowSyntheticDefaultImports, esModuleInterop, forceConsistentCasingInFileNames, incremental, isolatedModules, jsx (+22 more)
 
-### Community 70 - "PrismaRepository"
-Cohesion: 0.08
-Nodes (9): AutopostRepository, Injectable, ErrorsRepository, ListErrorsParams, Injectable, PrismaRepository, PrismaService, PrismaTransaction (+1 more)
+### Community 58 - "bluesky.provider.ts"
+Cohesion: 0.13
+Nodes (11): getSsrfSafeAxios(), getSsrfSafeDispatcher(), getSsrfSafeFetch(), BlueskyPendingData, BlueskyProvider, getVideoJobStatus(), reduceImageBySize(), startVideoUpload() (+3 more)
 
-### Community 71 - "OAuthController"
-Cohesion: 0.10
-Nodes (20): OAuthAuthorizedController, OAuthController, ApiTags, Body, Controller, Get, GetOrgFromRequest, GetUserFromRequest (+12 more)
+### Community 59 - "SettingsController"
+Cohesion: 0.11
+Nodes (12): SettingsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+4 more)
 
-### Community 72 - "compilerOptions"
+### Community 60 - "compilerOptions"
 Cohesion: 0.07
 Nodes (29): compilerOptions, allowJs, allowSyntheticDefaultImports, esModuleInterop, forceConsistentCasingInFileNames, jsx, lib, module (+21 more)
 
-### Community 73 - "InstagramProvider"
-Cohesion: 0.11
-Nodes (4): InstagramProvider, DashboardFunction, Rules, Tool
-
-### Community 74 - "AdminStatsRepository"
-Cohesion: 0.14
-Nodes (11): AdminStatsRepository, OrgActivityParams, OrgActivityResponse, PerSocial, PerState, sortDesc(), StatsParams, StatsResponse (+3 more)
-
-### Community 75 - "ThirdPartyManager"
-Cohesion: 0.15
-Nodes (11): ThirdPartyController, ApiTags, Body, Controller, Delete, Get, GetOrgFromRequest, Param (+3 more)
-
-### Community 76 - "useT"
+### Community 61 - "MastodonProvider"
 Cohesion: 0.12
-Nodes (38): useCustomProviderFunction(), useIntegration(), getValues(), useSettings(), Plug(), ThreadFinisher(), DevtoSettings(), DevtoTags() (+30 more)
+Nodes (3): MastodonCustomProvider, MastodonProvider, ClientInformation
 
-### Community 77 - "ClippingActivity"
-Cohesion: 0.12
-Nodes (12): ClippingActivity, Activity, ActivityMethod, Injectable, {
-  checkClippingAnalyse,
-  checkClipFetch,
-  checkClipRender,
-  failClip,
-  createClippingDrafts,
-  finishClipping,
-  failClipping,
-}, clippingClipWorkflow(), clippingWorkflow(), reason() (+4 more)
-
-### Community 78 - "PostActivity"
-Cohesion: 0.17
-Nodes (10): PostActivity, Activity, ActivityMethod, Injectable, missingPostWorkflow(), { searchForMissingThreeHoursPosts }, DETAILS, readDetails() (+2 more)
-
-### Community 79 - "targets"
-Cohesion: 0.07
-Nodes (28): buckets, json, include, locale, source, targets, provider, baseUrl (+20 more)
-
-### Community 80 - "EncryptionService"
-Cohesion: 0.14
-Nodes (8): AwsKmsProvider, kms, EmptyProvider, EncryptionInterface, LocalProvider, EncryptionService, integrationEncryptedFields, Injectable
-
-### Community 81 - "TiktokBusinessProvider"
+### Community 62 - "TiktokBusinessProvider"
 Cohesion: 0.15
 Nodes (3): TiktokBusinessProvider, Rules, Tool
 
-### Community 83 - "SettingsController"
-Cohesion: 0.12
-Nodes (15): SettingsController, ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest (+7 more)
-
-### Community 84 - "PublicController"
+### Community 63 - "AdminStatsRepository"
 Cohesion: 0.14
-Nodes (13): PublicController, pump, ApiTags, Body, Controller, Get, Param, Post (+5 more)
+Nodes (11): AdminStatsRepository, OrgActivityParams, OrgActivityResponse, PerSocial, PerState, sortDesc(), StatsParams, StatsResponse (+3 more)
 
-### Community 85 - "impersonate.tsx"
+### Community 64 - "PublicController"
+Cohesion: 0.14
+Nodes (15): PublicController, pump, ApiTags, Body, Controller, Get, Param, Post (+7 more)
+
+### Community 65 - "render.analytics.tsx"
+Cohesion: 0.18
+Nodes (20): StatisticsModal(), BarList(), BreakdownPanels(), chartColors, exact(), format(), Meter(), AnalyticsChart() (+12 more)
+
+### Community 66 - "targets"
+Cohesion: 0.07
+Nodes (28): buckets, json, include, locale, source, targets, provider, baseUrl (+20 more)
+
+### Community 67 - "EncryptionService"
+Cohesion: 0.14
+Nodes (8): AwsKmsProvider, kms, EmptyProvider, EncryptionInterface, LocalProvider, EncryptionService, integrationEncryptedFields, Injectable
+
+### Community 69 - "impersonate.tsx"
 Cohesion: 0.09
-Nodes (13): ApplyCouponModal(), Charge, ChargesModal(), colorOptions, CouponInfo, CreditsUsage(), CreditUsage, GrantCreditsModal() (+5 more)
+Nodes (15): ApplyCouponModal(), Charge, ChargesModal(), colorOptions, CouponInfo, CreditsUsage(), CreditUsage, GrantCreditsModal() (+7 more)
 
-### Community 86 - "EmailActivity"
-Cohesion: 0.13
-Nodes (11): EmailActivity, Injectable, Email, emailSignal, digestEmailWorkflow(), { getUserOrgs, sendEmailAsync }, digestEmailWorkflowV2(), { getUserOrgs, sendEmailAsync, claimReviewAskEmail } (+3 more)
+### Community 71 - ".getIntegrationById"
+Cohesion: 0.11
+Nodes (7): AnalyticsController, ApiTags, Controller, Get, GetOrgFromRequest, Param, Query
 
-### Community 87 - "EmailInterface"
+### Community 72 - ".connectSocialInternal"
+Cohesion: 0.11
+Nodes (3): PermissionsService, Injectable, useHasScroll()
+
+### Community 75 - "EmailInterface"
 Cohesion: 0.12
 Nodes (11): RFC-2047, EmailInterface, EmptyProvider, NodeMailerProvider, transporter, resend, ResendProvider, ses (+3 more)
 
-### Community 88 - "attribution.provider.interface.ts"
-Cohesion: 0.13
-Nodes (12): AttributionLead, AttributionProvider(), AttributionProviderAbstract, AttributionProviderParams, AttributionPurchase, AttributionProviderManager, Injectable, AttributionService (+4 more)
+### Community 76 - "PendingCheckResponse"
+Cohesion: 0.12
+Nodes (4): RedditSettingsDto, RedditProvider, Tool, PendingCheckResponse
 
-### Community 89 - "PixelProviderAbstract"
+### Community 77 - "PixelProviderAbstract"
 Cohesion: 0.14
 Nodes (9): PixelEvent, PixelProvider(), PixelProviderAbstract, PixelProviderParams, PixelProviderManager, Injectable, FacebookPixelProvider, XPixelProvider (+1 more)
 
-### Community 90 - "scripts"
+### Community 78 - "scripts"
 Cohesion: 0.07
 Nodes (27): scripts, build, build:backend, build:extension, build:frontend, build:orchestrator, commands:build:development, dev (+19 more)
 
-### Community 91 - "compilerOptions"
+### Community 79 - "OAuthController"
+Cohesion: 0.12
+Nodes (17): OAuthAuthorizedController, OAuthController, ApiTags, Body, Controller, Get, GetOrgFromRequest, GetUserFromRequest (+9 more)
+
+### Community 80 - "start.mcp.ts"
+Cohesion: 0.13
+Nodes (21): checkConfiguration(), start(), trustedOrigins(), RFC-8414, RFC-9728, hasMoreArrayItemsThan(), enableOidcEmailClaims, endListenStream() (+13 more)
+
+### Community 81 - "compilerOptions"
 Cohesion: 0.08
 Nodes (25): compilerOptions, allowSyntheticDefaultImports, declaration, emitDecoratorMetadata, experimentalDecorators, forceConsistentCasingInFileNames, incremental, module (+17 more)
 
-### Community 92 - "compilerOptions"
+### Community 82 - "compilerOptions"
 Cohesion: 0.08
 Nodes (25): compilerOptions, allowSyntheticDefaultImports, declaration, emitDecoratorMetadata, experimentalDecorators, forceConsistentCasingInFileNames, incremental, module (+17 more)
 
-### Community 93 - "launches.component.tsx"
-Cohesion: 0.10
-Nodes (11): metadata, metadata, LaunchesComponent(), MenuComponentInterface, SVGLine(), ReviewAsk, ReviewAskBanner(), useReviewAsk() (+3 more)
-
-### Community 94 - "internal.channels.tsx"
-Cohesion: 0.10
-Nodes (17): delayOptions, aspectRatio, generateCaptions, HeygenProviderComponent(), useThirdPartyFunction(), useThirdPartyFunctionSWR(), useThirdPartySubmit(), useThirdParty() (+9 more)
-
-### Community 95 - "editor.tsx"
+### Community 83 - "register.tsx"
 Cohesion: 0.11
-Nodes (16): CompressionWrapper, useUppyUploader(), Editor(), EditorImage, insertImages(), InterceptBoldShortcut, InterceptUnderlineShortcut, OnlyEditor (+8 more)
+Nodes (11): metadata, Inputs, Login(), LoginWithOidc(), AppleProvider(), GithubProvider(), GoogleProvider(), OauthProvider() (+3 more)
 
-### Community 96 - "compilerOptions"
+### Community 84 - "compilerOptions"
 Cohesion: 0.08
 Nodes (25): compilerOptions, allowSyntheticDefaultImports, declaration, emitDecoratorMetadata, experimentalDecorators, forceConsistentCasingInFileNames, incremental, module (+17 more)
 
-### Community 97 - "oauth.service.ts"
-Cohesion: 0.10
-Nodes (21): RFC-8252, RFC-8707, browserSchemes, EmailClaimsApp, hubspotAppClientId(), hubspotAppClientSecret(), hubspotInstallRedirectUri(), hubspotInstallUrl() (+13 more)
-
-### Community 98 - "IsSafeWebhookUrl"
-Cohesion: 0.15
-Nodes (13): Injectable, WebhooksRepository, Injectable, WebhooksService, IsSafeWebhookUrl(), OnlyURL, IsDefined, IsString (+5 more)
-
-### Community 99 - "ThreadsProvider"
+### Community 85 - "ThreadsProvider"
 Cohesion: 0.13
 Nodes (3): ThreadsProvider, Plug, Rules
 
-### Community 100 - "layout.component.tsx"
-Cohesion: 0.12
-Nodes (11): FirstBillingComponent(), ContinueProvider(), TrialTracker(), Title(), MenuItemInterface, TopMenu(), useMenuItem(), ToolTip() (+3 more)
+### Community 86 - "attribution.provider.interface.ts"
+Cohesion: 0.14
+Nodes (11): AttributionLead, AttributionProvider(), AttributionProviderAbstract, AttributionProviderParams, AttributionPurchase, AttributionProviderManager, Injectable, AttributionService (+3 more)
 
-### Community 102 - "YoutubeProvider"
+### Community 88 - "AgentGraphService"
+Cohesion: 0.10
+Nodes (12): AgentRun, Command, Injectable, AgentGraphService, category, contentZod(), hook, model (+4 more)
+
+### Community 89 - "ClippingActivity"
+Cohesion: 0.13
+Nodes (11): ClippingActivity, Activity, ActivityMethod, Injectable, {
+  checkClippingAnalyse,
+  checkClippingRender,
+  createClippingDrafts,
+  finishClipping,
+  failClipping,
+}, clippingWorkflowV2(), reason(), runJob() (+3 more)
+
+### Community 91 - "Post"
 Cohesion: 0.15
-Nodes (4): clientAndYoutube(), DashboardFunction, Rules, YoutubeProvider
+Nodes (23): ArrayMinSize, ALLOWED_ATTR, ALLOWED_TAGS, postContentPlainText(), sanitizePostContent(), CreatePostDto, Integration, Post (+15 more)
 
-### Community 103 - "compilerOptions"
+### Community 92 - "IUploadProvider"
+Cohesion: 0.13
+Nodes (8): { fileTypeStream }, getMaxSize(), maxSizeStream(), UPLOAD_ALLOWED_MIME, uploadStreamToStorage(), MulterStreamEngine, streamUploadOptions(), IUploadProvider
+
+### Community 93 - "NoAuthIntegrationsController"
+Cohesion: 0.11
+Nodes (17): NoAuthIntegrationsController, ApiTags, Body, CheckPolicies, Controller, Get, Param, Post (+9 more)
+
+### Community 94 - "oauth.controller.ts"
+Cohesion: 0.12
+Nodes (21): RFC-6749, RFC-7591, IsEmail, CreateOrgUserDto, IsBoolean, IsDefined, IsIn, IsOptional (+13 more)
+
+### Community 96 - "layout.component.tsx"
+Cohesion: 0.12
+Nodes (11): ContinueProvider(), TrialTracker(), Impersonate(), Title(), MenuItemInterface, TopMenu(), useMenuItem(), ToolTip() (+3 more)
+
+### Community 97 - "show.all.providers.tsx"
+Cohesion: 0.11
+Nodes (15): InitPayload, Window, GeneralPreviewComponent(), IntegrationContext, IntegrationContextType, Providers, ShowAllProviders, whoCanReply (+7 more)
+
+### Community 98 - "GetPostsDto"
+Cohesion: 0.11
+Nodes (10): Postiz, toQueryString(), GetPostsDto, IsBoolean, IsDateString, IsNumber, IsOptional, IsString (+2 more)
+
+### Community 99 - "compilerOptions"
 Cohesion: 0.08
 Nodes (24): compilerOptions, allowSyntheticDefaultImports, baseUrl, declaration, emitDecoratorMetadata, esModuleInterop, experimentalDecorators, forceConsistentCasingInFileNames (+16 more)
 
-### Community 104 - "AgentGraphInsertService"
-Cohesion: 0.10
-Nodes (10): AgentGraphInsertService, category, hook, model, topic, Injectable, WorkflowChannelsState, AgentModule (+2 more)
-
-### Community 105 - "webhook.url.validator.ts"
+### Community 100 - "is.general.server.side.ts"
 Cohesion: 0.11
-Nodes (18): ImportMediaDto, ImportMediaItemDto, ArrayMinSize, IsDefined, IsString, Type, ValidateNested, isBlockedLiteralHost() (+10 more)
+Nodes (8): metadata, metadata, metadata, metadata, metadata, metadata, metadata, isGeneralServerSide()
 
-### Community 106 - "LinkedinPageProvider"
-Cohesion: 0.11
-Nodes (4): LinkedinPageProvider, DashboardFunction, Plug, Rules
-
-### Community 107 - "AutomationActivity"
-Cohesion: 0.15
-Nodes (8): Activity, ActivityMethod, AutomationActivity, Injectable, automationCleanupWorkflow(), { cleanupAutomationRuns, resubscribeAutomationChannels }, automationWorkflow(), newAutomationRun
-
-### Community 108 - "public.api.module.ts"
+### Community 101 - "PrismaRepository"
 Cohesion: 0.12
-Nodes (7): authenticatedController, PublicApiModule, Module, PublicAuthMiddleware, Injectable, SuperAdminGuard, Injectable
+Nodes (6): NotificationsRepository, Injectable, PrismaRepository, PrismaService, PrismaTransaction, Injectable
 
-### Community 109 - "page.tsx"
+### Community 102 - "main.billing.component.tsx"
+Cohesion: 0.14
+Nodes (17): BillingFeatures(), EmbeddedBilling, FeatureItem, FirstBillingComponent(), ModeComponent, useBillingFeatures(), BillingCycle(), creditTypes (+9 more)
+
+### Community 103 - "link.preview.card.tsx"
+Cohesion: 0.16
+Nodes (13): FacebookPreview(), FacebookSettings(), postType, AutoLinkPreviewNote(), LinkPreview, LinkPreviewCard(), useAutoLinkPreviewUrl(), useLinkPreview() (+5 more)
+
+### Community 104 - "stripHtmlValidation"
+Cohesion: 0.16
+Nodes (15): InstagramPreview(), PinterestPreview(), TiktokPreview(), YoutubePreview(), madeForKids, type, YoutubeSettings(), bold (+7 more)
+
+### Community 105 - ".getSocialIntegration"
+Cohesion: 0.22
+Nodes (6): PostActivity, Activity, ActivityMethod, Injectable, missingPostWorkflow(), { searchForMissingThreeHoursPosts }
+
+### Community 106 - "OpenaiService"
+Cohesion: 0.11
+Nodes (5): HeygenProvider, DashboardFunction, ThirdParty, OpenaiService, Injectable
+
+### Community 107 - "r2.uploader.ts"
+Cohesion: 0.28
+Nodes (19): abortMultipartUpload(), ALLOWED_EXT_TO_MIME, completeMultipartUpload(), createMultipartUpload(), { fileTypeFromBuffer }, generateRandomString(), handleR2Upload(), isOwnUpload() (+11 more)
+
+### Community 108 - "page.tsx"
 Cohesion: 0.15
-Nodes (12): Auth(), metadata, metadata, Page(), LoginWithOidc(), FetchWrapperComponent(), customFetch(), fetchBackend (+4 more)
+Nodes (12): Auth(), metadata, metadata, Page(), FetchWrapperComponent(), customFetch(), fetchBackend, Params (+4 more)
 
-### Community 110 - "variable.context.tsx"
+### Community 109 - "variable.context.tsx"
 Cohesion: 0.14
 Nodes (13): ActionControls(), aiCreditIds(), CloseContext, Polonto(), GenerateTab, PictureGeneratorPanel, PictureGeneratorSection, store (+5 more)
 
-### Community 111 - "overrides"
-Cohesion: 0.10
-Nodes (21): bcrypt, bcrypt, @ai-sdk/provider-utils@3>undici, engine.io-client>ws, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/node, @modelcontextprotocol/server (+13 more)
+### Community 110 - "mcp.relay.service.ts"
+Cohesion: 0.15
+Nodes (8): als, Ctx, getRelay(), instanceFetch(), McpRelayService, requiredTools, SelfHostedInstance, Injectable
 
-### Community 112 - "initialize.sentry.ts"
+### Community 111 - "AutopostDto"
+Cohesion: 0.10
+Nodes (12): AutopostRepository, Injectable, AutopostDto, Integrations, IsArray, IsBoolean, IsDefined, IsOptional (+4 more)
+
+### Community 112 - "TumblrDto"
+Cohesion: 0.09
+Nodes (18): DiscordDto, IsDefined, IsString, JSONSchema, MinLength, DribbbleDto, IsDefined, IsOptional (+10 more)
+
+### Community 114 - "MediaActivity"
+Cohesion: 0.16
+Nodes (10): MediaActivity, Activity, ActivityMethod, Injectable, deleteMediaWorkflow(), {
+  deleteOrganizationMedia,
+  deleteOrganizationPostFiles,
+  reportMediaDeletionIncomplete,
+}, { checkMediaProcessing, failMediaProcessing }, processMediaWorkflow() (+2 more)
+
+### Community 115 - "initialize.sentry.ts"
 Cohesion: 0.14
 Nodes (15): activities, AppModule, Module, bootstrap(), asSent(), asSentValue(), initializeSentry(), isPlain() (+7 more)
 
-### Community 113 - "Post"
-Cohesion: 0.20
-Nodes (19): ArrayMinSize, CreatePostDto, Integration, Post, PostContent, Tags, IsArray, IsBoolean (+11 more)
-
-### Community 114 - "YoutubeSettingsDto"
+### Community 117 - "YoutubeSettingsDto"
 Cohesion: 0.12
 Nodes (17): getYoutubeTagsLength(), IsYoutubeTagsLength(), IsYoutubeTagsLengthConstraint, IsArray, IsBoolean, IsDefined, IsIn, IsOptional (+9 more)
 
-### Community 115 - "AutomationsController"
+### Community 118 - "AutomationsController"
 Cohesion: 0.20
 Nodes (9): AutomationsController, ApiTags, Body, Controller, Delete, Get, GetOrgFromRequest, Param (+1 more)
 
-### Community 116 - "automationsEnabled"
-Cohesion: 0.16
-Nodes (8): Index(), metadata, automationsEnabled(), automationWebhooksEnabled(), automationWebhooksOnly(), AutomationActionParams, AutomationActionType, requestedScopes()
-
-### Community 117 - "package.json"
+### Community 119 - "package.json"
 Cohesion: 0.11
 Nodes (18): author, dependencies, node-fetch, description, files, node-fetch, dist, keywords (+10 more)
 
-### Community 118 - "oauth-middleware.ts"
+### Community 120 - "AgentGraphInsertService"
+Cohesion: 0.12
+Nodes (10): AgentGraphInsertService, category, hook, model, topic, Injectable, WorkflowChannelsState, AgentModule (+2 more)
+
+### Community 121 - "oauth-middleware.ts"
 Cohesion: 0.17
 Nodes (16): createOAuthMiddleware(), IntrospectionResponse, OAuthMiddlewareLogger, OAuthMiddlewareOptions, OAuthMiddlewareResult, RFC-9728, escapeHeaderValue(), extractBearerToken() (+8 more)
 
-### Community 119 - "GmbProvider"
+### Community 122 - "GmbProvider"
 Cohesion: 0.14
 Nodes (4): clientAndGmb(), GmbProvider, DashboardFunction, Rules
 
-### Community 121 - "app.module.ts"
-Cohesion: 0.13
-Nodes (11): ApiModule, Module, AppModule, Global, Module, PoliciesGuard, Injectable, ThirdPartyModule (+3 more)
+### Community 123 - "NotificationService"
+Cohesion: 0.14
+Nodes (6): NotificationsController, ApiTags, Controller, Get, NotificationService, Injectable
 
-### Community 122 - "ConfigurationChecker"
+### Community 124 - ".authorize"
+Cohesion: 0.16
+Nodes (4): Query, enableOidcEmailClaims(), isVerifiedHost(), openAiOAuthClientId()
+
+### Community 125 - "ConfigurationChecker"
 Cohesion: 0.20
 Nodes (4): ConfigurationTask, Command, Injectable, ConfigurationChecker
 
-### Community 123 - "scripts"
+### Community 126 - "scripts"
 Cohesion: 0.11
 Nodes (17): author, description, keywords, license, name, scripts, build, build:sentry (+9 more)
 
-### Community 124 - "preview.provider.component.tsx"
+### Community 127 - "continue.integration.tsx"
 Cohesion: 0.16
-Nodes (14): InitPayload, Window, IntegrationContext, IntegrationContextType, ManageModal(), getProviderSettingsMeta(), Providers, DEFAULT_INTEGRATION (+6 more)
+Nodes (11): ConnectLink(), ConnectLinkDetails, Row(), useConnectLink(), ConfirmState, ContinueIntegration(), failedReturnURL(), SuccessState (+3 more)
 
-### Community 125 - "NewsletterInterface"
+### Community 128 - "launches.component.tsx"
+Cohesion: 0.19
+Nodes (10): ChannelReconnected(), MenuComponent(), MenuComponentInterface, SVGLine(), Menu(), suggestedFeatures(), useReconnectSuggested(), web3List (+2 more)
+
+### Community 129 - "reddit.provider.tsx"
+Cohesion: 0.13
+Nodes (13): RedditFlairDto, RedditSettingsDtoInner, RedditSettingsValueDto, IsBoolean, IsDefined, IsIn, IsString, IsUrl (+5 more)
+
+### Community 130 - "post.content.client.tsx"
+Cohesion: 0.17
+Nodes (16): applyHighlights(), clearHighlights(), HighlightRange, MARK_CLASS, markClassName(), marksOf(), PostContentClient(), textOffset() (+8 more)
+
+### Community 131 - "IsSafeWebhookUrl"
+Cohesion: 0.20
+Nodes (16): ImportMediaDto, ImportMediaItemDto, ArrayMinSize, IsDefined, IsString, Type, ValidateNested, IsSafeWebhookUrl() (+8 more)
+
+### Community 132 - "ssrf.safe.dispatcher.ts"
+Cohesion: 0.16
+Nodes (14): isBlockedLiteralHost(), ssrfSafeAxios, ssrfSafeConnector, ssrfSafeDispatcher, ssrfSafeLookup(), withLiteralIpGuard(), blockedIps, blockedIPv4Ranges (+6 more)
+
+### Community 133 - "NewsletterInterface"
 Cohesion: 0.20
 Nodes (6): NewsletterInterface, NewsletterService, BeehiivProvider, EmailEmptyProvider, ListmonkProvider, newsletterProviders
 
-### Community 126 - "nest-cli.json"
+### Community 134 - "package.json"
+Cohesion: 0.11
+Nodes (17): author, description, engines, node, jest-junit, outputDirectory, outputName, keywords (+9 more)
+
+### Community 135 - "nest-cli.json"
 Cohesion: 0.12
 Nodes (16): collection, compilerOptions, assets, deleteOutDir, manualRestart, plugins, tsConfigPath, watchAssets (+8 more)
 
-### Community 127 - "AutomationDto"
+### Community 136 - "AutomationDto"
 Cohesion: 0.19
 Nodes (15): ArrayMaxSize, AutomationActivationDto, AutomationDto, automationMatches, AutomationTriggerDto, IsArray, IsBoolean, IsDefined (+7 more)
 
-### Community 128 - "WebhookController"
-Cohesion: 0.15
-Nodes (11): ApiTags, Body, CheckPolicies, Controller, Delete, Get, GetOrgFromRequest, Param (+3 more)
+### Community 137 - "CopilotController"
+Cohesion: 0.21
+Nodes (11): CopilotController, copilotCors(), CheckPolicies, Controller, Get, GetOrgFromRequest, Param, Post (+3 more)
 
-### Community 129 - "nest-cli.json"
+### Community 138 - "nest-cli.json"
 Cohesion: 0.12
 Nodes (16): collection, compilerOptions, assets, deleteOutDir, manualRestart, plugins, tsConfigPath, watchAssets (+8 more)
 
-### Community 130 - "login.tsx"
-Cohesion: 0.15
-Nodes (7): metadata, Inputs, Login(), AppleProvider(), GoogleProvider(), WalletUiProvider(), WalletProvider()
+### Community 139 - "automationsEnabled"
+Cohesion: 0.18
+Nodes (9): Index(), metadata, Automations(), automationsEnabled(), automationWebhooksEnabled(), automationWebhooksOnly(), AutomationActionParams, AutomationActionType (+1 more)
 
-### Community 131 - "all.providers.settings.ts"
-Cohesion: 0.15
-Nodes (12): allProviders(), EmptySettings, None, ProviderExtension, IsIn, MoltbookDto, IsOptional, IsString (+4 more)
-
-### Community 132 - "nest-cli.json"
+### Community 140 - "nest-cli.json"
 Cohesion: 0.12
 Nodes (16): collection, compilerOptions, assets, deleteOutDir, manualRestart, plugins, tsConfigPath, watchAssets (+8 more)
 
-### Community 133 - "RedditSettingsDtoInner"
-Cohesion: 0.17
-Nodes (16): RedditFlairDto, RedditSettingsDto, RedditSettingsDtoInner, RedditSettingsValueDto, ArrayMinSize, IsBoolean, IsDefined, IsIn (+8 more)
+### Community 141 - "IntegrationsActivity"
+Cohesion: 0.15
+Nodes (8): IntegrationsActivity, Activity, ActivityMethod, Injectable, { encryptStoredTokens }, encryptTokensWorkflow(), { getIntegrationsById, refreshToken }, refreshTokenWorkflow()
 
-### Community 134 - "TikTokDto"
+### Community 142 - "TikTokDto"
 Cohesion: 0.18
 Nodes (16): TikTokDto, TikTokLocation, TikTokMusic, IsBoolean, IsDefined, IsIn, IsNumber, IsOptional (+8 more)
 
-### Community 135 - "paths"
+### Community 143 - "CloudflareStorage"
+Cohesion: 0.15
+Nodes (4): ALLOWED_MIME_TYPES, CloudflareStorage, { fileTypeFromBuffer }, UploadedStream
+
+### Community 144 - "overrides"
+Cohesion: 0.12
+Nodes (17): @ai-sdk/provider-utils@3>undici, engine.io-client>ws, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/node, @modelcontextprotocol/server, @modelcontextprotocol/server-legacy, multer (+9 more)
+
+### Community 145 - "paths"
 Cohesion: 0.12
 Nodes (17): apps/backend/src/*, apps/extension/src/*, apps/orchestrator/src/*, libraries/helpers/src/*, libraries/nestjs-libraries/src/*, libraries/plugins/src/*, libraries/react-shared-libraries/src/*, node_modules/@langchain/langgraph/dist/prebuilt/index.d.ts (+9 more)
 
-### Community 136 - "CopilotController"
-Cohesion: 0.21
-Nodes (10): CopilotController, copilotCors(), CheckPolicies, Controller, Get, GetOrgFromRequest, Param, Query (+2 more)
-
-### Community 137 - "AuthProviderAbstract"
-Cohesion: 0.20
-Nodes (7): AuthProvider(), AuthProviderAbstract, AuthProviderParams, AuthProviderManager, Injectable, hexToUint8Array(), WalletProvider
-
-### Community 138 - "messages.ts"
+### Community 147 - "messages.ts"
 Cohesion: 0.12
 Nodes (15): ErrorResponse, ExtensionRequest, ExtensionResponse, GetCookiesErrorResponse, GetCookiesRequest, GetCookiesResponse, GetCookiesSuccessResponse, GetProvidersRequest (+7 more)
 
-### Community 139 - "admin-stats.component.tsx"
+### Community 148 - "admin-stats.component.tsx"
 Cohesion: 0.15
 Nodes (8): metadata, AdminStatsComponent(), PerSocial, PRESETS, StatsBlock, StatsResponse, today(), useStats()
 
-### Community 140 - "facebook.background.ts"
-Cohesion: 0.19
-Nodes (12): getPresetBackground(), hexToRgb(), luminance(), mix(), ORDER, PALETTE, PresetBackground, rgbToHex() (+4 more)
+### Community 149 - "automation.modal.tsx"
+Cohesion: 0.16
+Nodes (6): AutomationButton(), AutomationDraft, Match, AutomationNote(), AutomationPreview(), withLinks()
 
-### Community 142 - "ThirdPartyRepository"
+### Community 150 - "automations.tsx"
 Cohesion: 0.17
-Nodes (4): ThirdPartyRepository, Injectable, ThirdPartyService, Injectable
+Nodes (10): EmptyState(), Status, useTemplates(), ReconnectBanner(), ReconnectChannel, ReconnectChannels(), ReconnectFeature, ReconnectPage (+2 more)
 
-### Community 143 - "InstagramDto"
+### Community 151 - "VideoManager"
 Cohesion: 0.17
-Nodes (15): Collaborators, InstagramAudio, InstagramDto, IsArray, IsBoolean, IsDefined, IsIn, IsNumber (+7 more)
+Nodes (7): GenerateVideoOptionsTool, Injectable, Injectable, VideoFunctionTool, getValidationSchemas(), Injectable, VideoManager
 
-### Community 144 - "video.module.ts"
+### Community 152 - "DevToSettingsDto"
 Cohesion: 0.14
-Nodes (12): Image, Seedance, SeedanceParams, ArrayMaxSize, IsArray, IsString, Type, ValidateNested (+4 more)
+Nodes (14): DevToSettingsDto, ArrayMaxSize, IsArray, IsDefined, IsOptional, IsString, Matches, MinLength (+6 more)
 
-### Community 145 - "package.json"
-Cohesion: 0.12
-Nodes (15): author, description, engines, node, jest-junit, outputDirectory, outputName, keywords (+7 more)
+### Community 153 - "UploadFactory"
+Cohesion: 0.20
+Nodes (6): SlideshowJob, SlideshowResult, UploadFactory, Global, Module, UploadModule
 
-### Community 146 - ".allowsEmailClaims"
-Cohesion: 0.21
-Nodes (4): enableOidcEmailClaims(), isVerifiedHost(), openAiOAuthClientId(), selfHostedRelayEnabled()
+### Community 154 - "delete-account.component.tsx"
+Cohesion: 0.19
+Nodes (9): metadata, DeleteAccountComponent(), DeleteAccountInfo, useConfirmDeleteAccount(), useDeleteAccountConfirm(), useDeleteAccountInfo(), DeleteAccountLink(), DeletionLink (+1 more)
 
-### Community 147 - "IntegrationsActivity"
-Cohesion: 0.18
-Nodes (8): IntegrationsActivity, Activity, ActivityMethod, Injectable, { encryptStoredTokens }, encryptTokensWorkflow(), { getIntegrationsById, refreshToken }, refreshTokenWorkflow()
+### Community 155 - "automation.select.component.tsx"
+Cohesion: 0.24
+Nodes (11): AutomationModal(), AutomationSummary(), AutomationActionInterface, AutomationInterface, AutomationRunsInterface, AutomationTypeInterface, swrOptions, useAutomationRuns() (+3 more)
 
-### Community 148 - "compilerOptions"
+### Community 156 - "compilerOptions"
 Cohesion: 0.13
 Nodes (14): compilerOptions, allowSyntheticDefaultImports, declaration, esModuleInterop, incremental, module, removeComments, rootDir (+6 more)
 
-### Community 149 - "AdminApplyCouponDto"
+### Community 157 - "AdminApplyCouponDto"
 Cohesion: 0.13
 Nodes (13): IsInt, AdminApplyCouponDto, IsDefined, IsIn, IsNumber, IsString, Max, Min (+5 more)
 
-### Community 150 - "posts.list.minify.ts"
+### Community 158 - "posts.list.minify.ts"
 Cohesion: 0.26
 Nodes (14): expandPostItem(), expandPosts(), expandPostsList(), INTEGRATION_KEYS, mapKeys(), minifyPostItem(), minifyPosts(), minifyPostsList() (+6 more)
 
-### Community 154 - "r2.uploader.ts"
-Cohesion: 0.30
-Nodes (14): abortMultipartUpload(), ALLOWED_EXT_TO_MIME, completeMultipartUpload(), createMultipartUpload(), { fileTypeFromBuffer }, generateRandomString(), handleR2Upload(), listParts() (+6 more)
+### Community 159 - "LoadToolsService"
+Cohesion: 0.17
+Nodes (6): LoadToolsService, renderArray(), Injectable, MastraService, Injectable, pStore
 
-### Community 155 - "ClippingController"
+### Community 160 - "ThirdPartyRepository"
+Cohesion: 0.18
+Nodes (4): ThirdPartyRepository, Injectable, ThirdPartyService, Injectable
+
+### Community 162 - "WordpressProvider"
+Cohesion: 0.19
+Nodes (3): Rules, Tool, WordpressProvider
+
+### Community 163 - "revenuecat.provider.ts"
+Cohesion: 0.18
+Nodes (5): PaymentInvoice, PaymentProvider(), PaymentProviderParams, RevenueCatProvider, RevenueCatSubscription
+
+### Community 164 - "ClippingController"
 Cohesion: 0.18
 Nodes (8): ClippingController, ApiTags, Body, Controller, Get, GetOrgFromRequest, Param, Query
 
-### Community 156 - "EnterpriseController"
+### Community 165 - "EnterpriseController"
 Cohesion: 0.23
 Nodes (5): EnterpriseController, ApiTags, Body, Controller, Post
 
-### Community 157 - "deleteDialog"
-Cohesion: 0.07
-Nodes (32): ApprovedAppsComponent(), useApprovedApps(), AddOrEditWebhook(), Autopost(), details, getOptions(), getOptionsChoose(), DeveloperComponent() (+24 more)
+### Community 166 - "agent.chat.tsx"
+Cohesion: 0.15
+Nodes (4): metadata, metadata, Agent(), AgentChat()
 
-### Community 158 - "Postiz"
-Cohesion: 0.18
-Nodes (6): Postiz, toQueryString(), GetPostsDto, IsDateString, IsOptional, IsString
+### Community 167 - "new.uploader.tsx"
+Cohesion: 0.23
+Nodes (6): CompressionWrapper, useUppyUploader(), fetchUploadApiEndpoint(), getUppyUploadPlugin(), sleep(), WaitForMediaProcessing
 
-### Community 159 - "deny"
+### Community 168 - "postWorkflowV106"
+Cohesion: 0.16
+Nodes (13): {
+  getPostsList,
+  getPost,
+  inAppNotification,
+  changeState,
+  updatePost,
+  sendWebhooks,
+  isCommentable,
+}, iterate, poke, postWorkflowV106(), proxyCheckTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue(), ForgotReturnPasswordDto (+5 more)
+
+### Community 169 - "deny"
 Cohesion: 0.14
 Nodes (13): permissions, deny, $schema, Bash(cat .env), Bash(head .env), Bash(less .env), Bash(more .env), Bash(nano .env) (+5 more)
 
-### Community 160 - "start.mcp.ts"
-Cohesion: 0.20
-Nodes (12): RFC-8414, runWithContext(), enableOidcEmailClaims, endListenStream(), fixAcceptHeader(), hubspotOAuthClientId, oauthScopes, openAiOAuthClientId (+4 more)
-
-### Community 161 - "FarcasterProvider"
+### Community 170 - "FarcasterProvider"
 Cohesion: 0.14
 Nodes (3): FarcasterProvider, Rules, Tool
 
-### Community 162 - "compilerOptions"
+### Community 173 - "compilerOptions"
 Cohesion: 0.14
 Nodes (13): compilerOptions, allowSyntheticDefaultImports, esModuleInterop, forceConsistentCasingInFileNames, noFallthroughCasesInSwitch, noImplicitOverride, noImplicitReturns, strict (+5 more)
 
-### Community 163 - "tsconfig.lib.json"
+### Community 174 - "tsconfig.lib.json"
 Cohesion: 0.14
 Nodes (13): compilerOptions, declaration, esModuleInterop, outDir, types, exclude, extends, include (+5 more)
 
-### Community 164 - ".status"
+### Community 175 - ".status"
 Cohesion: 0.15
 Nodes (8): ClippingWidgetController, ApiTags, Controller, Get, GetOrgFromRequest, Query, Req, Header
 
-### Community 165 - "AppleProvider"
+### Community 176 - "OAuthAppController"
+Cohesion: 0.17
+Nodes (7): OAuthAppController, ApiTags, Body, Controller, Delete, Get, Put
+
+### Community 177 - "AppleProvider"
 Cohesion: 0.28
 Nodes (7): AppleProvider, clientSecret(), defaultRedirect(), getConfig(), AuthProvider, FinishTrial(), usePaymentAction()
 
-### Community 166 - "testimonial.component.tsx"
+### Community 178 - "linkedin.pixel.component.tsx"
+Cohesion: 0.27
+Nodes (9): linkedinEventId(), LinkedInPixelComponent(), readLinkedInClickId(), saveLinkedInClickIdFromUrl(), useLinkedInClickId(), useLinkedInPixelEvent(), usePixelEvent(), usePixelsEnabled() (+1 more)
+
+### Community 179 - "testimonial.component.tsx"
 Cohesion: 0.22
 Nodes (6): Testimonial(), ImageSrc, SafeImage(), SafeImageProps, testimonials1, testimonials2
 
-### Community 167 - "postWorkflowV106"
+### Community 180 - "strip.links.ts"
 Cohesion: 0.22
-Nodes (9): reanchorInterval(), slimPost(), {
+Nodes (7): InformationComponent(), bareDomain, hasLinks(), schemeUrl, stripLinks(), unicodeUrl, urlRegex()
+
+### Community 181 - "facebook.background.ts"
+Cohesion: 0.24
+Nodes (11): getPresetBackground(), hexToRgb(), luminance(), mix(), ORDER, PALETTE, PresetBackground, rgbToHex() (+3 more)
+
+### Community 183 - "postWorkflowV111"
+Cohesion: 0.22
+Nodes (10): reanchorInterval(), slimPost(), {
   getPostsList,
   getPost,
   inAppNotification,
@@ -1269,138 +1174,102 @@ Nodes (9): reanchorInterval(), slimPost(), {
   updatePost,
   sendWebhooks,
   isCommentable,
-}, iterate, poke, postWorkflowV106(), proxyCheckTaskQueue(), proxyMutationTaskQueue() (+1 more)
+}, iterate, poke, postWorkflowV111(), proxyCheckTaskQueue(), proxyCommentTaskQueue() (+2 more)
 
-### Community 168 - "LemmySettingsDtoInner"
-Cohesion: 0.19
-Nodes (12): LemmySettingsDto, LemmySettingsDtoInner, LemmySettingsValueDto, ArrayMinSize, IsDefined, IsOptional, IsString, IsUrl (+4 more)
+### Community 184 - "oauth.service.ts"
+Cohesion: 0.22
+Nodes (10): RFC-8252, browserSchemes, EmailClaimsApp, hubspotAppClientId(), hubspotAppClientSecret(), hubspotInstallRedirectUri(), hubspotInstallUrl(), hubspotOAuthClientId() (+2 more)
 
-### Community 169 - "MediumSettingsDto"
-Cohesion: 0.17
-Nodes (12): MediumSettingsDto, MediumTagsSettings, ArrayMaxSize, IsArray, IsDefined, IsOptional, IsString, Matches (+4 more)
-
-### Community 170 - "HashnodeProvider"
-Cohesion: 0.17
-Nodes (3): HashnodeProvider, DashboardFunction, Tool
-
-### Community 173 - "runpod.media.processor.ts"
-Cohesion: 0.26
-Nodes (5): IMediaProcessor, MediaProcessorJob, MediaProcessorResult, MediaProcessorStatus, RunPodMediaProcessor
-
-### Community 174 - "compilerOptions"
-Cohesion: 0.15
-Nodes (12): compilerOptions, forceConsistentCasingInFileNames, module, noFallthroughCasesInSwitch, noImplicitOverride, noImplicitReturns, strict, extends (+4 more)
-
-### Community 175 - "tsconfig.lib.json"
-Cohesion: 0.15
-Nodes (12): compilerOptions, declaration, outDir, types, exclude, extends, include, node (+4 more)
-
-### Community 176 - "package.json"
-Cohesion: 0.17
-Nodes (11): author, description, keywords, license, name, scripts, build, dev (+3 more)
-
-### Community 177 - "ClippingDto"
-Cohesion: 0.18
-Nodes (10): ClippingDto, ArrayMaxSize, IsArray, IsIn, IsInt, IsOptional, IsString, IsUrl (+2 more)
-
-### Community 178 - ".upload"
-Cohesion: 0.20
-Nodes (9): MediaWidgetController, ApiTags, Body, Controller, Get, GetOrgFromRequest, Req, UploadedFile (+1 more)
-
-### Community 179 - "ai.video.tsx"
-Cohesion: 0.18
-Nodes (5): AiVideo(), Modal(), Voice, VideoFunctionWrapper, VideoWrapper()
-
-### Community 180 - "package.json"
-Cohesion: 0.17
-Nodes (11): author, description, keywords, license, name, scripts, build, dev (+3 more)
-
-### Community 181 - "video.activity.ts"
-Cohesion: 0.20
-Nodes (6): Activity, ActivityMethod, Injectable, VideoActivity, { generateVideo }, generateVideoWorkflow()
-
-### Community 183 - "CreateGeneratedPostsDto"
-Cohesion: 0.27
-Nodes (11): CreateGeneratedPostsDto, InnerPost, PostGroup, ArrayMinSize, IsArray, IsDefined, IsNumber, IsString (+3 more)
-
-### Community 184 - "HashnodeSettingsDto"
+### Community 186 - "HashnodeSettingsDto"
 Cohesion: 0.17
 Nodes (12): HashnodeSettingsDto, HashnodeTagsSettings, ArrayMinSize, IsArray, IsDefined, IsOptional, IsString, Matches (+4 more)
 
-### Community 185 - "WordpressDto"
+### Community 187 - "LemmySettingsDtoInner"
+Cohesion: 0.19
+Nodes (12): LemmySettingsDto, LemmySettingsDtoInner, LemmySettingsValueDto, ArrayMinSize, IsDefined, IsOptional, IsString, IsUrl (+4 more)
+
+### Community 188 - "MediumSettingsDto"
 Cohesion: 0.17
-Nodes (11): IsArray, IsDefined, IsIn, IsNumber, IsOptional, IsString, MinLength, Type (+3 more)
+Nodes (12): MediumSettingsDto, MediumTagsSettings, ArrayMaxSize, IsArray, IsDefined, IsOptional, IsString, Matches (+4 more)
 
-### Community 186 - "XDto"
+### Community 189 - "HashnodeProvider"
 Cohesion: 0.17
-Nodes (11): IsBoolean, IsIn, IsOptional, IsString, JSONSchema, Matches, MinLength, Type (+3 more)
+Nodes (3): HashnodeProvider, DashboardFunction, Tool
 
-### Community 187 - "AnalyticsController"
-Cohesion: 0.33
-Nodes (7): AnalyticsController, ApiTags, Controller, Get, GetOrgFromRequest, Param, Query
+### Community 190 - "ListmonkProvider"
+Cohesion: 0.17
+Nodes (3): ListmonkProvider, Rules, Tool
 
-### Community 188 - "compilerOptions"
+### Community 191 - "runpod.media.processor.ts"
+Cohesion: 0.26
+Nodes (5): IMediaProcessor, MediaProcessorJob, MediaProcessorResult, MediaProcessorStatus, RunPodMediaProcessor
+
+### Community 192 - "compilerOptions"
+Cohesion: 0.15
+Nodes (12): compilerOptions, forceConsistentCasingInFileNames, module, noFallthroughCasesInSwitch, noImplicitOverride, noImplicitReturns, strict, extends (+4 more)
+
+### Community 193 - "tsconfig.lib.json"
+Cohesion: 0.15
+Nodes (12): compilerOptions, declaration, outDir, types, exclude, extends, include, node (+4 more)
+
+### Community 194 - "package.json"
+Cohesion: 0.17
+Nodes (11): author, description, keywords, license, name, scripts, build, dev (+3 more)
+
+### Community 195 - ".upload"
+Cohesion: 0.20
+Nodes (9): MediaWidgetController, ApiTags, Body, Controller, Get, GetOrgFromRequest, Req, UploadedFile (+1 more)
+
+### Community 196 - "command.module.ts"
+Cohesion: 0.21
+Nodes (6): CommandModule, Module, bootstrap(), RefreshTokens, Command, Injectable
+
+### Community 197 - "package.json"
+Cohesion: 0.17
+Nodes (11): author, description, keywords, license, name, scripts, build, dev (+3 more)
+
+### Community 198 - "clipping.processor.interface.ts"
+Cohesion: 0.20
+Nodes (9): DeepgramService, Injectable, ClipJob, ClippingTranscript, ClippingWord, ClipResult, IngestJob, IngestResult (+1 more)
+
+### Community 199 - "CreateGeneratedPostsDto"
+Cohesion: 0.27
+Nodes (11): CreateGeneratedPostsDto, InnerPost, PostGroup, ArrayMinSize, IsArray, IsDefined, IsNumber, IsString (+3 more)
+
+### Community 200 - "MediaDto"
+Cohesion: 0.18
+Nodes (11): MediaDto, IsDefined, IsString, IsUrl, Validate, ValidateIf, IsOptional, IsString (+3 more)
+
+### Community 201 - "all.providers.settings.ts"
+Cohesion: 0.20
+Nodes (9): allProviders(), AllProvidersSettings, EmptySettings, None, ProviderExtension, IsIn, MoltbookDto, IsOptional (+1 more)
+
+### Community 202 - "compilerOptions"
 Cohesion: 0.18
 Nodes (10): compilerOptions, allowSyntheticDefaultImports, declaration, esModuleInterop, module, removeComments, sourceMap, target (+2 more)
 
-### Community 189 - "package.json"
+### Community 203 - "package.json"
 Cohesion: 0.18
 Nodes (10): author, description, keywords, license, name, scripts, build, dev (+2 more)
 
-### Community 190 - "compilerOptions"
+### Community 204 - "compilerOptions"
 Cohesion: 0.18
 Nodes (10): compilerOptions, allowSyntheticDefaultImports, declaration, esModuleInterop, module, removeComments, sourceMap, target (+2 more)
 
-### Community 191 - "background.ts"
+### Community 205 - "background.ts"
 Cohesion: 0.27
 Nodes (8): ALLOWED_APPS, AllowedApp, clearAlarmIfEmpty(), extractCookies(), findApp(), getStoredEntries(), isBackendAllowed(), refreshAllCookies()
 
-### Community 192 - "send.email.workflow.ts"
-Cohesion: 0.22
-Nodes (6): { sendEmail }, { sendEmail: sendBulkEmail }, { sendEmail: sendPriorityEmail }, sendEmailWorkflow(), emailQueues, getTemporalModule()
+### Community 206 - "comments.components.tsx"
+Cohesion: 0.24
+Nodes (6): Auth(), linkDomain(), metadata, CommentComposer(), CommentsComponents(), loadRecaptchaToken()
 
-### Community 193 - "AutopostDto"
-Cohesion: 0.22
-Nodes (10): AutopostDto, Integrations, IsArray, IsBoolean, IsDefined, IsOptional, IsString, IsUrl (+2 more)
+### Community 207 - "settings.component.tsx"
+Cohesion: 0.24
+Nodes (4): metadata, SettingsPopup(), roles, TeamsComponent()
 
-### Community 194 - "CreatePublicCommentDto"
+### Community 208 - "postWorkflowV110"
 Cohesion: 0.25
-Nodes (10): AddCommentDto, CreatePublicCommentDto, ResolveCommentDto, IsBoolean, IsInt, IsOptional, IsString, MaxLength (+2 more)
-
-### Community 195 - "AuthorizeSelfHostedDto"
-Cohesion: 0.31
-Nodes (10): ApproveOAuthDto, AuthorizeOAuthQueryDto, AuthorizeSelfHostedDto, RFC-8707, IsDefined, IsEmail, IsIn, IsOptional (+2 more)
-
-### Community 196 - "GetPostsListDto"
-Cohesion: 0.18
-Nodes (10): GetPostsListDto, PostListStateFilter, IsArray, IsIn, IsNumber, IsOptional, IsString, Max (+2 more)
-
-### Community 197 - "DevToSettingsDto"
-Cohesion: 0.18
-Nodes (11): DevToSettingsDto, ArrayMaxSize, IsArray, IsDefined, IsOptional, IsString, Matches, MinLength (+3 more)
-
-### Community 199 - "OAuthAppController"
-Cohesion: 0.22
-Nodes (6): OAuthAppController, ApiTags, Body, Controller, Delete, Put
-
-### Community 200 - "billing.history.component.tsx"
-Cohesion: 0.33
-Nodes (7): BillingHistory(), formatAmount(), formatDate(), Invoice, useInvoices(), InvoicesComponent(), InvoicesIcon()
-
-### Community 201 - "postWorkflowV109"
-Cohesion: 0.29
-Nodes (8): {
-  getPostsList,
-  getPost,
-  inAppNotification,
-  changeState,
-  updatePost,
-  sendWebhooks,
-  isCommentable,
-}, iterate, poke, postWorkflowV109(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
-
-### Community 202 - "postWorkflowV110"
-Cohesion: 0.29
 Nodes (8): {
   getPostsList,
   getPost,
@@ -1411,7 +1280,63 @@ Nodes (8): {
   isCommentable,
 }, iterate, poke, postWorkflowV110(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
 
-### Community 203 - "postWorkflowV108"
+### Community 209 - "postWorkflowV112"
+Cohesion: 0.25
+Nodes (8): {
+  getPostsList,
+  getPost,
+  inAppNotification,
+  changeState,
+  updatePost,
+  sendWebhooks,
+  isCommentable,
+}, iterate, poke, postWorkflowV112(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
+
+### Community 210 - "PublicAuthMiddleware"
+Cohesion: 0.12
+Nodes (10): PublicApiModule, Module, PublicAuthMiddleware, Injectable, Activity, ActivityMethod, Injectable, VideoActivity (+2 more)
+
+### Community 211 - "media.dto.ts"
+Cohesion: 0.27
+Nodes (4): isAllowedUploadPath(), ValidatorConstraint, ValidUrlExtension, ValidUrlPath
+
+### Community 212 - "truncateForTemporal"
+Cohesion: 0.20
+Nodes (3): ClippingStop, safeStringify(), truncateForTemporal()
+
+### Community 213 - "CreatePublicCommentDto"
+Cohesion: 0.25
+Nodes (10): AddCommentDto, CreatePublicCommentDto, ResolveCommentDto, IsBoolean, IsInt, IsOptional, IsString, MaxLength (+2 more)
+
+### Community 214 - "GetPostsListDto"
+Cohesion: 0.18
+Nodes (10): GetPostsListDto, PostListStateFilter, IsArray, IsIn, IsNumber, IsOptional, IsString, Max (+2 more)
+
+### Community 215 - "WordpressDto"
+Cohesion: 0.18
+Nodes (10): IsArray, IsDefined, IsIn, IsNumber, IsOptional, IsString, MinLength, Type (+2 more)
+
+### Community 216 - "XDto"
+Cohesion: 0.18
+Nodes (11): IsBoolean, IsIn, IsOptional, IsString, JSONSchema, Matches, MinLength, Type (+3 more)
+
+### Community 218 - "LocalStorage"
+Cohesion: 0.31
+Nodes (3): { fileTypeFromBuffer }, LOCAL_STORAGE_ALLOWED_MIME, LocalStorage
+
+### Community 219 - "posts.controller.ts"
+Cohesion: 0.24
+Nodes (7): LinkPreviewDto, IsUrl, SeparatePostsDto, IsInt, IsString, Min, Type
+
+### Community 220 - "AuthProviderAbstract"
+Cohesion: 0.27
+Nodes (5): AuthProvider(), AuthProviderAbstract, AuthProviderParams, AuthProviderManager, Injectable
+
+### Community 221 - "billing.history.component.tsx"
+Cohesion: 0.33
+Nodes (7): BillingHistory(), formatAmount(), formatDate(), Invoice, useInvoices(), InvoicesComponent(), InvoicesIcon()
+
+### Community 222 - "postWorkflowV108"
 Cohesion: 0.29
 Nodes (8): {
   getPostsList,
@@ -1423,19 +1348,7 @@ Nodes (8): {
   isCommentable,
 }, iterate, poke, postWorkflowV108(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
 
-### Community 204 - "postWorkflowV111"
-Cohesion: 0.29
-Nodes (8): {
-  getPostsList,
-  getPost,
-  inAppNotification,
-  changeState,
-  updatePost,
-  sendWebhooks,
-  isCommentable,
-}, iterate, poke, postWorkflowV111(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
-
-### Community 205 - "postWorkflowV107"
+### Community 223 - "postWorkflowV107"
 Cohesion: 0.29
 Nodes (8): {
   getPostsList,
@@ -1447,7 +1360,7 @@ Nodes (8): {
   isCommentable,
 }, iterate, poke, postWorkflowV107(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
 
-### Community 206 - "postWorkflowV112"
+### Community 224 - "postWorkflowV109"
 Cohesion: 0.29
 Nodes (8): {
   getPostsList,
@@ -1457,343 +1370,384 @@ Nodes (8): {
   updatePost,
   sendWebhooks,
   isCommentable,
-}, iterate, poke, postWorkflowV112(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
+}, iterate, poke, postWorkflowV109(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
 
-### Community 207 - "compilerOptions"
+### Community 225 - "postWorkflowV113"
+Cohesion: 0.29
+Nodes (8): {
+  getPostsList,
+  getPost,
+  inAppNotification,
+  changeState,
+  updatePost,
+  setPostNote,
+  sendWebhooks,
+  isCommentable,
+}, iterate, poke, postWorkflowV113(), proxyCheckTaskQueue(), proxyCommentTaskQueue(), proxyMutationTaskQueue(), proxyTaskQueue()
+
+### Community 226 - "compilerOptions"
 Cohesion: 0.20
 Nodes (9): compilerOptions, allowSyntheticDefaultImports, declaration, module, removeComments, sourceMap, target, extends (+1 more)
 
-### Community 208 - "ValidUrlExtension"
-Cohesion: 0.27
-Nodes (4): isAllowedUploadPath(), ValidatorConstraint, ValidUrlExtension, ValidUrlPath
-
-### Community 209 - "hubspot.provider.ts"
-Cohesion: 0.33
-Nodes (4): HubspotProvider, ThirdParty(), ThirdPartyAbstract, ThirdPartyParams
-
-### Community 210 - "PinterestSettingsDto"
+### Community 227 - "PinterestSettingsDto"
 Cohesion: 0.20
 Nodes (9): PinterestSettingsDto, IsDefined, IsString, IsUrl, JSONSchema, Matches, MaxLength, MinLength (+1 more)
 
-### Community 211 - "SearchPostsDto"
+### Community 228 - "SearchPostsDto"
 Cohesion: 0.20
 Nodes (9): SearchPostsDto, IsArray, IsDateString, IsNumber, IsOptional, IsString, Min, MinLength (+1 more)
 
-### Community 214 - "NotificationsController"
-Cohesion: 0.25
-Nodes (4): NotificationsController, ApiTags, Controller, Get
+### Community 230 - "ApprovedAppsController"
+Cohesion: 0.22
+Nodes (6): ApprovedAppsController, ApiTags, Controller, Delete, Get, Param
 
-### Community 215 - "authorize.component.tsx"
-Cohesion: 0.42
-Nodes (5): OAuthAuthorize(), useCurrentUser(), useOrganizations(), consentRedirect(), OAuthSelfHosted()
-
-### Community 216 - "sentry.component.tsx"
+### Community 231 - "sentry.component.tsx"
 Cohesion: 0.39
 Nodes (4): SentryComponent(), initializeSentryClient(), initializeSentryBasic(), initializeSentryServer()
 
-### Community 219 - "MediaDto"
+### Community 232 - "instagram.collaborators.tsx"
 Cohesion: 0.28
-Nodes (6): MediaDto, IsDefined, IsString, IsUrl, Validate, ValidateIf
+Nodes (6): AudioResult, formatDuration(), InstagramAudioSelector(), SelectedAudio, graduationStrategies, postType
 
-### Community 220 - "infinite.workflow.register.ts"
+### Community 233 - "UpdatePostDateDto"
 Cohesion: 0.22
-Nodes (5): InfiniteWorkflowRegister, InfiniteWorkflowRegisterModule, Global, Injectable, Module
+Nodes (7): IsTimeZone, IsDateString, IsDefined, IsOptional, UpdatePostDateDto, TimezoneDto, IsOptional
 
-### Community 221 - "temporal.register.ts"
+### Community 234 - "ClippingDto"
 Cohesion: 0.22
-Nodes (5): TemporalRegister, TemporalRegisterMissingSearchAttributesModule, Global, Injectable, Module
+Nodes (9): ClippingDto, IsArray, IsIn, IsInt, IsOptional, IsString, IsUrl, Max (+1 more)
 
-### Community 222 - "GoogleProvider"
+### Community 235 - "ShortLinkService"
+Cohesion: 0.25
+Nodes (4): imageSources(), ShortLinkService, toAsciiUrl(), Injectable
+
+### Community 236 - "GoogleProvider"
 Cohesion: 0.46
 Nodes (4): defaultRedirect(), GoogleProvider, makeClient(), AuthProvider
 
-### Community 223 - "continue.integration.tsx"
-Cohesion: 0.36
-Nodes (5): ContinueIntegration(), SuccessState, TwoStepState, useChannelList(), useSelf()
+### Community 239 - "web3.list.tsx"
+Cohesion: 0.54
+Nodes (4): MoltbookProvider(), MoltbookReconnect(), Web3ProviderInterface, Web3ReconnectInterface
 
-### Community 226 - "ReelFarmProvider"
+### Community 240 - "clipping.workflow.ts"
+Cohesion: 0.43
+Nodes (7): {
+  checkClippingAnalyse,
+  checkClipFetch,
+  checkClipRender,
+  failClip,
+  createClippingDrafts,
+  finishClipping,
+  failClipping,
+}, clippingClipWorkflow(), clippingWorkflow(), reason(), runJob(), { submitClippingAnalyse, submitClipFetch, submitClipRender }, { transcribeClipping, pickClippingClips, captionClip }
+
+### Community 241 - "ReelFarmProvider"
 Cohesion: 0.25
 Nodes (3): ReelFarmProvider, DashboardFunction, ThirdParty
 
-### Community 227 - "LoginUserDto"
+### Community 242 - "load.tools.service.ts"
+Cohesion: 0.29
+Nodes (5): ChatModule, Global, Module, AgentState, toolList
+
+### Community 243 - "LoginUserDto"
 Cohesion: 0.25
 Nodes (7): LoginUserDto, IsDefined, IsEmail, IsIn, IsString, MinLength, ValidateIf
 
-### Community 228 - "IntegrationTimeDto"
+### Community 244 - "IntegrationTimeDto"
 Cohesion: 0.29
 Nodes (7): IntegrationTimeDto, IntegrationValidateTimeDto, IsArray, IsDefined, IsNumber, Type, ValidateNested
 
-### Community 229 - "mewe.provider.tsx"
-Cohesion: 0.22
-Nodes (8): MeweComponent(), MeweDto, IsIn, IsOptional, IsString, JSONSchema, MinLength, ValidateIf
-
-### Community 230 - "TumblrDto"
+### Community 245 - "FacebookDto"
 Cohesion: 0.25
-Nodes (7): IsOptional, IsString, Matches, MaxLength, MinLength, ValidateIf, TumblrDto
+Nodes (8): FacebookDto, IsBoolean, IsIn, IsOptional, IsString, IsUrl, JSONSchema, ValidateIf
 
-### Community 231 - "AddTeamMemberDto"
+### Community 246 - "MeweDto"
+Cohesion: 0.25
+Nodes (7): MeweDto, IsIn, IsOptional, IsString, JSONSchema, MinLength, ValidateIf
+
+### Community 247 - "AddTeamMemberDto"
 Cohesion: 0.25
 Nodes (7): AddTeamMemberDto, IsBoolean, IsDefined, IsEmail, IsIn, IsString, ValidateIf
 
-### Community 234 - "ThrottlerBehindProxyGuard"
-Cohesion: 0.32
-Nodes (4): isPublicComment(), ThrottlerBehindProxyGuard, ThrottlerRealIpGuard, Injectable
-
-### Community 235 - "MonitorController"
+### Community 248 - "MonitorController"
 Cohesion: 0.29
 Nodes (5): MonitorController, ApiTags, Controller, Get, Param
 
-### Community 236 - "posts.validation.exception.ts"
+### Community 249 - "posts.validation.exception.ts"
 Cohesion: 0.33
 Nodes (4): PostValidationError, PostValidationException, PostValidationExceptionFilter, Catch
 
-### Community 237 - "removeAuth"
+### Community 250 - "removeAuth"
 Cohesion: 0.33
 Nodes (4): removeAuth(), HttpExceptionFilter, HttpForbiddenException, Catch
 
-### Community 238 - "FarcasterProvider"
+### Community 251 - "FarcasterProvider"
 Cohesion: 0.29
 Nodes (3): client, FarcasterProvider, AuthProvider
 
-### Community 240 - "useFireEvents"
+### Community 253 - "WalletProvider"
+Cohesion: 0.33
+Nodes (3): hexToUint8Array(), WalletProvider, AuthProvider
+
+### Community 254 - "useFireEvents"
 Cohesion: 0.48
 Nodes (3): NewSubscription(), useFireEvents(), UtmSaver()
 
-### Community 241 - "plugs.context.ts"
+### Community 255 - "threads.provider.tsx"
+Cohesion: 0.33
+Nodes (4): ThreadsDto, IsBoolean, IsOptional, JSONSchema
+
+### Community 256 - "plugs.context.ts"
 Cohesion: 0.33
 Nodes (5): FieldsInterface, PlugInterface, PlugsContext, PlugSettings, PlugsInterface
 
-### Community 242 - "RegisterClientDto"
+### Community 257 - "RegisterClientDto"
 Cohesion: 0.29
 Nodes (6): ArrayNotEmpty, RegisterClientDto, IsArray, IsDefined, IsOptional, IsString
 
-### Community 243 - "GetMediaDto"
+### Community 259 - "ConnectLinkDto"
+Cohesion: 0.29
+Nodes (6): ConnectLinkDto, IsBoolean, IsDefined, IsIn, IsOptional, IsUrl
+
+### Community 260 - "GetMediaDto"
 Cohesion: 0.29
 Nodes (6): GetMediaDto, IsNumber, IsOptional, IsString, Min, Transform
 
-### Community 244 - "PlugDto"
+### Community 261 - "CreateOAuthAppDto"
+Cohesion: 0.29
+Nodes (6): CreateOAuthAppDto, IsDefined, IsOptional, IsString, IsUrl, MaxLength
+
+### Community 262 - "PlugDto"
 Cohesion: 0.38
 Nodes (6): FieldsDto, PlugDto, IsDefined, IsString, Type, ValidateNested
 
-### Community 245 - "farcaster.dto.ts"
+### Community 263 - "farcaster.dto.ts"
 Cohesion: 0.38
 Nodes (6): FarcasterDto, FarcasterId, FarcasterValue, IsString, Type, ValidateNested
 
-### Community 246 - "GmbSettingsDto"
+### Community 264 - "GmbSettingsDto"
 Cohesion: 0.29
 Nodes (6): GmbSettingsDto, IsIn, IsOptional, IsString, IsUrl, ValidateIf
 
-### Community 247 - "WhopDto"
+### Community 265 - "WhopDto"
 Cohesion: 0.29
 Nodes (6): IsDefined, IsOptional, IsString, JSONSchema, MinLength, WhopDto
 
-### Community 251 - "HealthController"
+### Community 268 - "ExtractContentService"
+Cohesion: 0.33
+Nodes (3): ExtractContentService, findDepth(), Injectable
+
+### Community 271 - "authorize.component.tsx"
+Cohesion: 0.53
+Nodes (3): OAuthAuthorize(), useCurrentUser(), useOrganizations()
+
+### Community 272 - "autopost.tsx"
+Cohesion: 0.47
+Nodes (4): AddOrEditWebhook(), details, getOptions(), getOptionsChoose()
+
+### Community 273 - "HealthController"
 Cohesion: 0.33
 Nodes (4): HealthController, Controller, Get, Res
 
-### Community 252 - ".eslintrc.json"
+### Community 274 - ".eslintrc.json"
 Cohesion: 0.33
 Nodes (5): extends, ignorePatterns, !**/*, ../../.eslintrc.json, overrides
 
-### Community 253 - "async.storage.ts"
-Cohesion: 0.33
-Nodes (3): als, Ctx, SelfHostedInstance
-
-### Community 255 - "StarsListDto"
+### Community 278 - "StarsListDto"
 Cohesion: 0.33
 Nodes (5): StarsListDto, IsDefined, IsIn, IsNumber, IsOptional
 
-### Community 256 - "ForgotReturnPasswordDto"
-Cohesion: 0.33
-Nodes (6): ForgotReturnPasswordDto, IsDefined, IsIn, IsString, MinLength, ValidateIf
-
-### Community 257 - "GeneratorDto"
+### Community 279 - "GeneratorDto"
 Cohesion: 0.33
 Nodes (5): GeneratorDto, IsBoolean, IsIn, IsString, MinLength
 
-### Community 258 - "SaveMediaInformationDto"
+### Community 280 - "SaveMediaInformationDto"
 Cohesion: 0.33
 Nodes (5): SaveMediaInformationDto, IsNumber, IsString, IsUrl, ValidateIf
 
-### Community 259 - "UploadDto"
+### Community 281 - "UploadDto"
 Cohesion: 0.33
 Nodes (6): IsBoolean, IsDefined, IsOptional, IsString, Validate, UploadDto
 
-### Community 260 - "GetNotificationsDto"
+### Community 282 - "GetNotificationsDto"
 Cohesion: 0.33
 Nodes (5): GetNotificationsDto, IsNumber, IsOptional, Min, Transform
 
-### Community 261 - "TokenExchangeDto"
+### Community 283 - "TokenExchangeDto"
 Cohesion: 0.33
 Nodes (5): TokenExchangeDto, IsDefined, IsOptional, IsString, ValidateIf
 
-### Community 263 - "ListmonkDto"
+### Community 284 - "UpdateOAuthAppDto"
+Cohesion: 0.33
+Nodes (5): IsOptional, IsString, IsUrl, MaxLength, UpdateOAuthAppDto
+
+### Community 285 - "ListmonkDto"
 Cohesion: 0.33
 Nodes (5): ListmonkDto, IsOptional, IsString, JSONSchema, MinLength
 
-### Community 265 - "UpdatePostAttachmentsDto"
+### Community 286 - "SkoolDto"
+Cohesion: 0.33
+Nodes (5): SkoolDto, IsDefined, IsString, JSONSchema, MinLength
+
+### Community 288 - "UpdatePostAttachmentsDto"
 Cohesion: 0.33
 Nodes (5): IsArray, IsDefined, Type, ValidateNested, UpdatePostAttachmentsDto
 
-### Community 266 - "AdminAddTeamMemberDto"
+### Community 289 - "AdminAddTeamMemberDto"
 Cohesion: 0.33
 Nodes (5): AdminAddTeamMemberDto, IsDefined, IsEmail, IsIn, IsString
 
-### Community 267 - "NotEnoughScopes"
+### Community 290 - "NotEnoughScopes"
 Cohesion: 0.40
 Nodes (3): NotEnoughScopesFilter, Catch, NotEnoughScopes
 
-### Community 268 - ".eslintrc.json"
+### Community 291 - ".eslintrc.json"
 Cohesion: 0.33
 Nodes (5): extends, ignorePatterns, !**/*, ../../.eslintrc.json, overrides
 
-### Community 269 - "RootController"
+### Community 292 - "RootController"
 Cohesion: 0.40
 Nodes (3): RootController, Controller, Get
 
-### Community 272 - "creation.method.badge.tsx"
+### Community 297 - "creation.method.badge.tsx"
 Cohesion: 0.50
 Nodes (4): CreationMethod, CreationMethodBadge(), Props, tooltipFor()
 
-### Community 273 - "dnd.provider.tsx"
+### Community 298 - "dnd.provider.tsx"
 Cohesion: 0.50
 Nodes (3): CalendarBackend(), DRAG_HANDLERS, isInsideEditor()
 
-### Community 274 - "mention.component.tsx"
+### Community 299 - "mention.component.tsx"
 Cohesion: 0.70
 Nodes (4): debounce(), MentionList(), suggestion(), updatePosition()
 
-### Community 276 - "eslint.config.mjs"
+### Community 301 - "eslint.config.mjs"
 Cohesion: 0.40
 Nodes (4): compat, __dirname, eslintConfig, __filename
 
-### Community 278 - "ResendActivationDto"
+### Community 307 - "ResendActivationDto"
 Cohesion: 0.40
 Nodes (4): ResendActivationDto, IsDefined, IsEmail, IsString
 
-### Community 279 - "ConnectIntegrationDto"
+### Community 308 - "review-ask.dto.ts"
 Cohesion: 0.40
-Nodes (4): ConnectIntegrationDto, IsDefined, IsOptional, IsString
+Nodes (4): ReviewAskDto, ReviewAskLinkDto, IsIn, IsString
 
-### Community 280 - "dev.to.settings.dto.ts"
-Cohesion: 0.50
-Nodes (3): DevToTagsSettingsDto, IsNumber, IsString
-
-### Community 281 - "UserDetailDto"
-Cohesion: 0.40
-Nodes (5): IsOptional, IsString, MinLength, ValidateNested, UserDetailDto
-
-### Community 282 - "FalService"
+### Community 309 - "FalService"
 Cohesion: 0.50
 Nodes (3): FalService, limit, Injectable
 
-### Community 283 - "server.js"
+### Community 310 - "temporal.heartbeat.ts"
+Cohesion: 0.60
+Nodes (4): DETAILS, readDetails(), setHeartbeatDetails(), withHeartbeat()
+
+### Community 311 - "server.js"
 Cohesion: 0.40
 Nodes (4): fs, http, path, server
 
-### Community 284 - "fetch-gtm.mjs"
+### Community 312 - "fetch-gtm.mjs"
 Cohesion: 0.50
 Nodes (3): __dirname, envPath, outPath
 
-### Community 285 - "fetch-pixels.mjs"
+### Community 313 - "fetch-pixels.mjs"
 Cohesion: 0.50
 Nodes (3): __dirname, envPath, pixels
 
-### Community 286 - "route.ts"
+### Community 314 - "route.ts"
 Cohesion: 0.83
 Nodes (3): GET(), iteratorToStream(), nodeStreamToIterator()
 
-### Community 287 - "return.url.component.tsx"
+### Community 315 - "return.url.component.tsx"
 Cohesion: 0.83
 Nodes (3): ReturnUrlComponent(), sameOriginUrl(), useReturnUrl()
 
-### Community 291 - "email-notifications.component.tsx"
+### Community 320 - "email-notifications.component.tsx"
 Cohesion: 0.67
 Nodes (3): EmailNotifications, EmailNotificationsComponent(), useEmailNotifications()
 
-### Community 293 - "UpdatePostSettingsDto"
+### Community 322 - "UpdatePostSettingsDto"
 Cohesion: 0.50
 Nodes (3): IsObject, IsDefined, UpdatePostSettingsDto
 
-### Community 294 - "TimezoneDto"
-Cohesion: 0.50
-Nodes (3): IsTimeZone, TimezoneDto, IsOptional
-
-### Community 297 - "GetOrgActivityDto"
+### Community 329 - "GetOrgActivityDto"
 Cohesion: 0.50
 Nodes (3): GetOrgActivityDto, IsDateString, IsOptional
 
-### Community 298 - "BillingCancelDto"
+### Community 330 - "BillingCancelDto"
 Cohesion: 0.50
 Nodes (3): BillingCancelDto, IsBoolean, IsOptional
 
-### Community 299 - "BillingSyncDto"
+### Community 331 - "BillingSyncDto"
 Cohesion: 0.50
 Nodes (3): BillingSyncDto, IsDefined, IsString
 
-### Community 300 - "ResetCreditsDto"
+### Community 332 - "ResetCreditsDto"
 Cohesion: 0.50
 Nodes (3): ResetCreditsDto, IsIn, IsString
 
-### Community 301 - "ApiKeyDto"
+### Community 333 - "ApiKeyDto"
 Cohesion: 0.50
 Nodes (3): ApiKeyDto, IsString, MinLength
 
-### Community 302 - "CustomerNameDto"
+### Community 334 - "CustomerNameDto"
 Cohesion: 0.50
 Nodes (3): CustomerNameDto, IsString, MinLength
 
-### Community 303 - "IntegrationFunctionDto"
+### Community 335 - "IntegrationFunctionDto"
 Cohesion: 0.50
 Nodes (3): IntegrationFunctionDto, IsDefined, IsString
 
-### Community 304 - "IntegrationNameDto"
+### Community 336 - "IntegrationNameDto"
 Cohesion: 0.50
 Nodes (3): IntegrationNameDto, IsDefined, IsString
 
-### Community 305 - "HubspotInstallQueryDto"
+### Community 337 - "HubspotInstallQueryDto"
 Cohesion: 0.50
 Nodes (3): HubspotInstallQueryDto, IsDefined, IsString
 
-### Community 307 - "exclude"
+### Community 338 - "TwitchDto"
+Cohesion: 0.50
+Nodes (3): IsIn, IsOptional, TwitchDto
+
+### Community 339 - "UpdateTeamMemberRoleDto"
+Cohesion: 0.50
+Nodes (3): IsIn, IsString, UpdateTeamMemberRoleDto
+
+### Community 341 - "exclude"
 Cohesion: 0.50
 Nodes (3): tmp, exclude, node_modules
 
-### Community 308 - "install.js"
+### Community 342 - "install.js"
 Cohesion: 0.50
 Nodes (3): { execSync }, fs, path
 
-### Community 325 - "@copilotkit/react-ui"
-Cohesion: 0.67
-Nodes (3): @copilotkit/react-ui, @copilotkit/react-core, @copilotkit/react-ui
-
-### Community 332 - "@nestjs/common"
-Cohesion: 0.67
-Nodes (3): @nestjs/common, nestjs-command, @nestjs/common
-
-### Community 333 - "lib"
+### Community 366 - "lib"
 Cohesion: 0.67
 Nodes (3): es2020, lib, dom
 
+### Community 458 - "PaymentController"
+Cohesion: 0.25
+Nodes (5): PaymentController, ApiTags, Controller, Param, Req
+
 ## Knowledge Gaps
-- **1200 isolated node(s):** `$schema`, `Read(./.env)`, `Edit(./.env)`, `Bash(cat .env)`, `Bash(less .env)` (+1195 more)
+- **1227 isolated node(s):** `$schema`, `Read(./.env)`, `Edit(./.env)`, `Bash(cat .env)`, `Bash(less .env)` (+1222 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **288 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **122 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `dependencies` connect `dependencies` to `@tiptap/react`, `@tiptap/suggestion`, `tldts`, `tslib`, `tweetnacl`, `twitter-api-v2`, `twitter-text`, `@types/bcrypt`, `@types/jsonwebtoken`, `@types/lodash`, `@types/mime`, `@types/mime-types`, `@types/multer`, `@types/nodemailer`, `@types/parse5`, `@types/react-dropzone`, `@types/remove-markdown`, `@types/sha256`, `@types/striptags`, `@types/yup`, `@uidotdev/usehooks`, `@uppy/aws-s3`, `@uppy/compressor`, `@uppy/core`, `@uppy/dashboard`, `@uppy/drag-drop`, `@uppy/file-input`, `@uppy/progress-bar`, `@uppy/react`, `@uppy/status-bar`, `@uppy/xhr-upload`, `use-debounce`, `utf-8-validate`, `viem`, `ws`, `yargs`, `yup`, `zod`, `zustand`, `attribution.provider.interface.ts`, `overrides`, `package.json`, `@copilotkit/react-ui`, `@nestjs/common`, `accept-language`, `@ag-ui/mastra`, `@atproto/api`, `@aws-sdk/client-kms`, `@aws-sdk/client-s3`, `@aws-sdk/client-sesv2`, `@aws-sdk/lib-storage`, `@aws-sdk/s3-request-presigner`, `axios`, `bs58`, `bufferutil`, `canvas`, `@casl/ability`, `chart.js`, `class-transformer`, `class-validator`, `class-validator-jsonschema`, `clsx`, `compression`, `@copilotkit/react-textarea`, `@copilotkit/runtime`, `@copilotkit/runtime-client-gql`, `copy-to-clipboard`, `dayjs`, `dotenv-cli`, `@dub/analytics`, `emoji-picker-react`, `evp_bytestokey`, `file-type`, `google-auth-library`, `@hookform/resolvers`, `hot-reload-extension-vite`, `i18next`, `i18next-browser-languagedetector`, `i18next-resources-to-backend`, `image-to-pdf`, `isomorphic-dompurify`, `json-to-graphql-query`, `jsonwebtoken`, `@langchain/community`, `@langchain/core`, `@langchain/langgraph`, `@langchain/openai`, `@langchain/tavily`, `lodash`, `@mantine/core`, `@mantine/dates`, `@mantine/hooks`, `@mastra/client-js`, `@mastra/core`, `@mastra/mcp`, `@mastra/memory`, `@mastra/pg`, `@meronex/icons`, `mime`, `mime-types`, `multer`, `@nest-lab/throttler-storage-redis`, `@nestjs/cli`, `@nestjs/core`, `@nestjs/microservices`, `@nestjs/platform-express`, `@nestjs/swagger`, `nestjs-temporal-core`, `@nestjs/throttler`, `next`, `next-plausible`, `@neynar/nodejs-sdk`, `node-fetch`, `node-telegram-bot-api`, `nodemailer`, `nostr-tools`, `openai`, `p-limit`, `parse5`, `polotno`, `@postiz/wallets`, `@prisma/client`, `react-country-flag`, `react-dnd`, `react-dnd-html5-backend`, `react-dom`, `react-dropzone`, `react-hook-form`, `react-hotkeys-hook`, `react-i18next`, `react-sortablejs`, `react-tag-autocomplete`, `react-tooltip`, `react-use-cookie`, `react-use-keypress`, `reflect-metadata`, `remove-markdown`, `resend`, `rss-parser`, `rxjs`, `sass`, `@sentry/nestjs`, `@sentry/nextjs`, `@sentry/profiling-node`, `@sentry/react`, `sha256`, `sharp`, `slugify`, `@solana/wallet-adapter-react`, `@solana/wallet-adapter-react-ui`, `stripe`, `@stripe/react-stripe-js`, `@stripe/stripe-js`, `striptags`, `subtitle`, `@swc/helpers`, `swr`, `tailwind-scrollbar`, `tailwindcss`, `@temporalio/activity`, `@temporalio/client`, `@temporalio/worker`, `@temporalio/workflow`, `timezones-list`, `@tiptap/extension-document`, `@tiptap/extension-hard-break`, `@tiptap/extension-history`, `@tiptap/extension-paragraph`, `@tiptap/extension-underline`?**
-  _High betweenness centrality (0.110) - this node is a cross-community bridge._
-- **Why does `bcrypt` connect `overrides` to `organization.service.ts`?**
-  _High betweenness centrality (0.084) - this node is a cross-community bridge._
-- **Why does `bcrypt` connect `overrides` to `dependencies`?**
-  _High betweenness centrality (0.068) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `dependencies` to `package.json`, `set.timezone.tsx`, `page.tsx`, `attribution.provider.interface.ts`, `.sendWebhooks`?**
+  _High betweenness centrality (0.075) - this node is a cross-community bridge._
+- **Why does `remove-markdown` connect `.sendWebhooks` to `dependencies`?**
+  _High betweenness centrality (0.049) - this node is a cross-community bridge._
+- **Why does `IntegrationService` connect `IntegrationService` to `PostResponse`, `PostsService`, `AgentToolInterface`, `IntegrationsActivity`, `OrganizationService`, `.saveProviderPage`, `GroupListTool`, `UsersService`, `SubscriptionService`, `AutopostService`, `automation.service.ts`, `integration.settings.transformer.ts`, `IntegrationRepository`, `EnterpriseController`, `WebhooksService`, `ClippingRepository`, `command.module.ts`, `.getIntegrationById`, `.connectSocialInternal`, `.createConnectLink`, `.checkPlugs`, `postWorkflowV110`, `postWorkflowV112`, `.getSocialIntegration`, `.modifySubscription`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
 - **What connects `$schema`, `Read(./.env)`, `Edit(./.env)` to the rest of the system?**
-  _1200 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `use.values.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.039992234517569406 - nodes in this community are weakly interconnected._
-- **Should `useModals` be split into smaller, more focused modules?**
-  _Cohesion score 0.035553485483620556 - nodes in this community are weakly interconnected._
-- **Should `SocialProvider` be split into smaller, more focused modules?**
-  _Cohesion score 0.05636092670369869 - nodes in this community are weakly interconnected._
+  _1229 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `dependencies` be split into smaller, more focused modules?**
+  _Cohesion score 0.010526315789473684 - nodes in this community are weakly interconnected._
+- **Should `useT` be split into smaller, more focused modules?**
+  _Cohesion score 0.06022659511031604 - nodes in this community are weakly interconnected._
+- **Should `PostResponse` be split into smaller, more focused modules?**
+  _Cohesion score 0.06201550387596899 - nodes in this community are weakly interconnected._

@@ -1,10 +1,31 @@
-# Postiz Self-Hosted Local Stack & Whitelist Portal Setup Guide
+# Postiz Self-Hosted Stack & Whitelist Portal Setup Guide
 
-Welcome! This document provides instructions for setting up, running, and managing this custom self-hosted fork of Postiz. It is configured to lock down public registration while letting you manage an authorized email whitelist, and is linked to a cloud-hosted dashboard.
+Welcome! This document covers both the **live production VM deployment** and local Docker setup for this custom self-hosted fork of Postiz (with whitelisted email registration and Google SSO).
 
 ---
 
-## 🚀 Quick Start (New PC Setup)
+## Production Cloud Deployment (Live 24/7)
+
+Postiz is **already hosted and running 24/7** alongside ChatbotX on a shared GCP Compute Engine VM behind Caddy automatic HTTPS:
+
+| Setting | Value |
+| :--- | :--- |
+| **Live Postiz URL** | `https://social.136.112.173.189.nip.io` |
+| **ChatbotX URL (same VM)** | `https://app.136.112.173.189.nip.io` |
+| **SSO Gateway** | `https://136.112.173.189.nip.io` |
+| **GCP Project / Zone / VM** | `chatbotx-503911` / `us-central1-a` / `chatbotx-server` (`e2-medium`, 4 GB RAM + 4 GB swap) |
+| **Static / External IP** | `136.112.173.189` |
+| **Docker Port Mapping** | `postiz-app` on `127.0.0.1:4007 -> 5000/tcp` (proxied by `/etc/caddy/Caddyfile`) |
+| **TikTok OAuth Redirect URI** | `https://social.136.112.173.189.nip.io/integrations/social/tiktok` |
+
+SSH access:
+```powershell
+gcloud compute ssh chatbotx-server --project=chatbotx-503911 --zone=us-central1-a
+```
+
+---
+
+## 🚀 Quick Start (Local PC Setup)
 
 To spin up the entire local stack on a new PC, follow these steps:
 
